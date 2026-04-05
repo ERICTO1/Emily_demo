@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+}
+
+.frame1000002892 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  border-radius: 4px 24px 24px;
+  background: #eff6ff;
+  padding: 16px;
+  width: 680px;
+  height: 104px;
+  min-height: 56px;
+
+  .greatQuestionTheCurr {
+    flex-grow: 1;
+    width: 648px;
+    line-height: 24px;
+    letter-spacing: 0;
+    color: var(--Neutral-Color-black, #1c2128);
+    font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 16px;
+  }
+}

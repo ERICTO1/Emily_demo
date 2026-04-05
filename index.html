@@ -1,0 +1,3011 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SA-Q1 2026 - Emily May Launch</title>
+    <!-- 引入 marked.js 用于渲染 Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        :root {
+            --Spacing-Spacing24: 24px;
+            --Spacing-SPacing0: 0px;
+            --Spacing-Spacing16: 16px;
+            --Spacing-Spacing08: 8px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* 禁止全屏滚动 */
+            height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh; /* 固定容器高度 */
+            margin: 0 auto;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 0%, #FFF 100%), linear-gradient(90deg, #DCF2F6 0%, #ECF5F6 25%, #F8F7F7 50%, #F1F3FB 75%, #E3EDFF 100%), linear-gradient(0deg, var(--Neutral-Color-White, #FFF) 0%, var(--Neutral-Color-White, #FFF) 100%), #FFF;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .top-section {
+            display: flex;
+            align-items: center;
+            column-gap: 8px;
+            padding: 8px 16px; /* 进一步减小上下 padding */
+            width: 100%;
+            min-height: 60px; /* 从 80px 减小到 60px */
+            background-image: linear-gradient(180deg, #ffffff 0%, #ffffff00 100%);
+            backdrop-filter: blur(15px); /* 增加毛玻璃效果 */
+            justify-content: center;
+            position: fixed; /* 固定在顶部 */
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            column-gap: 8px;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .aEmily1 {
+            display: flex;
+            position: relative;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            overflow: hidden;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: none; /* 确保无背景 */
+        }
+
+        .aEmoji {
+            z-index: 1;
+            width: 27px;
+            height: 27px;
+        }
+
+        .ellipse38 {
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            margin: 0;
+            padding: 0;
+            border-radius: 50%;
+            background: none;
+            box-shadow: none;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            border: none;
+        }
+
+        .logoGreenSketch {
+            width: 34px;
+            height: 34px;
+            filter: blur(2px);
+        }
+
+        .ellipse41 {
+            margin-top: 14px;
+            border-radius: 50%;
+            width: 27px;
+            height: 4px;
+            background-image: linear-gradient(90deg, #00e94499 0%, #0066ff99 100%);
+            filter: blur(4px);
+        }
+
+        .ellipse33 {
+            position: absolute;
+            top: 5px;
+            left: 9px;
+            z-index: 2;
+            width: 6px;
+            height: 15px;
+            transform: rotate(45deg);
+        }
+
+        .text-container {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            align-items: flex-start;
+            justify-content: center;
+            row-gap: 4px;
+        }
+
+        .emilyHomeSolarPotent {
+            flex-shrink: 0;
+            align-self: stretch;
+            line-height: 28px;
+            letter-spacing: 0;
+            color: #09425c;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            text-shadow: 0px 4px 4px #ffffff;
+            margin: 0;
+        }
+
+        .getATailoredPlanIn60 {
+            flex-shrink: 0;
+            align-self: stretch;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #13516e;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            text-shadow: 0px 4px 4px #ffffff;
+            margin: 0;
+        }
+
+        /* 聊天记录与 AI 卡片的主内容区 */
+        .main-content {
+            flex: 1;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 70px 16px 140px; /* 根据新的顶部高度调整上边距 (从90px改为70px) */
+            gap: 16px;
+            overflow-y: auto; /* 仅中间区域滚动 */
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .chat-content-inner {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .chat-message-row {
+            display: flex;
+            width: 100%;
+            margin-bottom: 8px;
+            animation: slideUpFadeIn 0.4s ease-out forwards;
+        }
+
+        @keyframes slideUpFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .chat-message-row.user {
+            justify-content: flex-end;
+        }
+
+        .chat-message-row.ai {
+            justify-content: flex-start;
+        }
+
+        /* 用户发送气泡 (Frame 1000003073) */
+        .bubble-user {
+            max-width: 80%;
+            padding: 16px;
+            background: #ffffff;
+            border-radius: 24px 4px 24px 24px;
+            box-shadow: -4px -4px 16px 0px #00e9441f, 4px 4px 16px 0px #0066ff1f;
+            color: #1c2128;
+            font-family: Roboto, sans-serif;
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+        /* AI 回复气泡 (Frame 1000003074 / Frame 1000002892) */
+        .bubble-ai {
+            max-width: 80%;
+            padding: 16px;
+            background: linear-gradient(#eff6ff, #eff6ff) padding-box,
+                        linear-gradient(90deg, #00ee46 0%, #428dff 100%) border-box;
+            border: 1px solid transparent;
+            border-radius: 4px 24px 24px 24px;
+            color: #1c2128;
+            font-family: Roboto, sans-serif;
+            font-size: 16px;
+            line-height: 24px;
+            word-wrap: break-word;       /* 确保长单词自动换行 */
+            word-break: break-word;      /* 防止长英文字符串或连续符号撑破气泡 */
+            white-space: normal;         /* 恢复 normal，因为 marked.js 已经处理了换行和段落，不需要 pre-wrap 来保留空行了 */
+            overflow-wrap: break-word;   /* 现代浏览器兼容性 */
+        }
+
+        /* Markdown 样式 */
+        .markdown-body {
+            font-family: Roboto, -apple-system, sans-serif;
+            font-size: 16px;
+            line-height: 1.5; /* 减小整体行高 */
+        }
+        .markdown-body p {
+            margin-top: 0;
+            margin-bottom: 8px; /* 减小段落间距 */
+        }
+        .markdown-body p:last-child {
+            margin-bottom: 0;
+        }
+        .markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4 {
+            margin-top: 12px;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #09425c;
+            line-height: 1.3;
+        }
+        .markdown-body h3 {
+            font-size: 18px;
+        }
+        .markdown-body ul, .markdown-body ol {
+            padding-left: 20px;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .markdown-body li {
+            margin-bottom: 4px;
+        }
+        .markdown-body a {
+            color: #0066ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .markdown-body a:hover {
+            text-decoration: underline;
+        }
+        .markdown-body img {
+            max-width: 100%;
+            max-height: 200px; /* 限制图片最大高度 */
+            width: auto;
+            height: auto;
+            border-radius: 8px;
+            margin: 8px 0;
+            box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+            display: block; /* 避免底部空白间隙 */
+            object-fit: contain; /* 保证图片比例缩放不拉伸 */
+        }
+        .markdown-body strong {
+            font-weight: 600;
+            color: #13516e;
+        }
+
+        /* AI 分析的主卡片 (Frame 1000003154) */
+        .ai-card {
+            width: 100%;
+            max-width: 680px;
+            background: #ffffff;
+            border-radius: 24px 4px 24px 24px;
+            box-shadow: -4px -4px 16px 0px #00e9441f, 4px 4px 16px 0px #0066ff1f;
+            display: flex;
+            flex-direction: column;
+            padding: 16px;
+            gap: 12px;
+            margin-bottom: 24px;
+            align-self: flex-start; /* 左对齐 */
+        }
+
+        .ai-card-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .ai-card-header img {
+            width: 24px;
+            height: 24px;
+        }
+
+        .ai-card-header span {
+            font-size: 14px;
+            color: #1c2128;
+            font-family: Roboto, sans-serif;
+        }
+
+        .ai-card-image-box {
+            width: 100%;
+            height: 486px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+            background: #f1f5f9;
+        }
+
+        .ai-card-image-box img,
+        .ai-card-image-box video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* 步骤进度标题 */
+        .step-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .step-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1c2128;
+            font-family: Roboto, sans-serif;
+        }
+
+        .step-subtitle {
+            font-size: 14px;
+            color: #9ca3af;
+            font-family: Roboto, sans-serif;
+        }
+
+        .question-text {
+            font-size: 14px;
+            color: #1c2128;
+            line-height: 20px;
+            font-family: Roboto, sans-serif;
+        }
+
+        /* 选项列表 */
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .option-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+            border: 1px solid #e2e6ec;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: #ffffff;
+        }
+
+        .option-item.selected {
+            border: 1px solid #00ee46; /* 选中态绿色边框 */
+            background: #ffffff;
+        }
+
+        .option-content {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex: 1;
+        }
+
+        .option-text-main {
+            font-size: 14px;
+            color: #1c2128;
+            font-weight: 700;
+        }
+
+        .option-text-sub {
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        .check-icon {
+            width: 24px;
+            height: 24px;
+        }
+
+        /* 底部按钮组 */
+        .card-footer-buttons {
+            display: flex;
+            gap: 8px;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .btn-next {
+            flex: 1;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            border-radius: 4px;
+            background-image: linear-gradient(90deg, #00ee46 3.94%, #428dff 95.29%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            box-shadow: inset 0px 0px 3px 0px #ffffff;
+        }
+
+        .btn-skip {
+            flex: 1;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            border: 1px solid #e2e6ec;
+            background: #ffffff;
+            color: #1578d0;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        /* 新 Electricity Bill 卡片专属样式 */
+        .eb-card {
+            display: flex;
+            flex-direction: column;
+            width: 680px;
+            border-radius: 24px 4px 24px 24px;
+            box-shadow: -4px -4px 16px 0px #00e9441f, 4px 4px 16px 0px #0066ff1f;
+            background: #ffffff;
+            padding: 16px;
+            gap: 16px;
+        }
+
+        .eb-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .eb-header img {
+            width: 24px;
+            height: 24px;
+            flex-shrink: 0;
+        }
+
+        .eb-header p {
+            font-size: 16px;
+            color: #1c2128;
+            line-height: 24px;
+            font-family: Roboto, sans-serif;
+            margin: 0;
+        }
+
+        .eb-tab-bar {
+            display: flex;
+            align-items: center;
+            background: #f5f5f7;
+            border-radius: 8px;
+            padding: 4px;
+            gap: 4px;
+        }
+
+        .eb-tab {
+            flex: 1;
+            text-align: center;
+            line-height: 20px;
+            color: #5f6975;
+            font-size: 14px;
+            padding: 4px 8px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .eb-tab.active {
+            background: #ffffff;
+            color: #1c2128;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+        }
+
+        .eb-content-panel {
+            display: none;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .eb-content-panel.active {
+            display: flex;
+        }
+
+        .eb-upload-area {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 180px;
+            border: 1px solid #e2e6ec;
+            border-radius: 12px;
+            gap: 16px;
+            cursor: pointer;
+        }
+
+        .eb-upload-area img {
+            width: 32px;
+            height: 32px;
+        }
+
+        .eb-upload-text-main {
+            font-size: 14px;
+            color: #5f6975;
+            line-height: 20px;
+            margin-bottom: 4px;
+        }
+
+        .eb-upload-text-sub {
+            font-size: 12px;
+            color: #9ca3af;
+            line-height: 16px;
+        }
+
+        .eb-options {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .eb-option-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+            border: 1px solid #e2e6ec;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #ffffff;
+        }
+
+        .eb-option-item.selected {
+            border-color: #00ee46;
+        }
+
+        .eb-option-text {
+            font-size: 14px;
+            color: #1c2128;
+        }
+
+        /* 分析进度列表样式 */
+        .analysis-progress-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .progress-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #1c2128;
+            font-family: Roboto, sans-serif;
+        }
+
+        .progress-item--hidden {
+            display: none;
+        }
+
+        .progress-item--pending {
+            opacity: 0.55;
+        }
+
+        .progress-item img {
+            width: 20px;
+            height: 20px;
+        }
+
+        .progress-icon--spinner {
+            animation: progress-spin 1s linear infinite;
+        }
+
+        @keyframes progress-spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .separator-line {
+            width: 100%;
+            height: 1px;
+            background: #e2e6ec;
+            margin: 4px 0;
+        }
+
+        .tailor-plan-box {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .tailor-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1c2128;
+            font-family: Roboto, sans-serif;
+        }
+
+        .tailor-desc {
+            font-size: 14px;
+            color: #1c2128;
+            line-height: 20px;
+            font-family: Roboto, sans-serif;
+        }
+
+        #aiCard.is-transitioning #step0 .card-footer-buttons {
+            display: none;
+        }
+
+        #aiCard.is-transitioning {
+            pointer-events: none;
+        }
+
+        /* 底部固定聊天框输入区域 */
+        .chat-input-wrapper {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            /* 移除固定高度，让内容自适应 */
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            padding: 16px 16px 40px; /* 调整为自适应 padding */
+            z-index: 30;
+            background-image: linear-gradient(180deg, #ffffff00 0%, #ffffff 100%);
+            backdrop-filter: blur(15px);
+        }
+
+        .chat-input-container {
+            display: flex;
+            flex-grow: 1;
+            max-width: 800px; /* 与 header 对齐 */
+            align-items: flex-start; /* 改为顶部对齐 */
+            column-gap: 12px;
+            outline: 1px solid #e2e6ec;
+            border-radius: 8px;
+            background: #ffffff;
+            padding: 4px 4px 4px 12px;
+        }
+
+        .chat-input-field {
+            flex-grow: 1;
+            padding: 8px 0;
+            min-height: 40px;
+            max-height: 120px;
+            overflow-y: auto; /* 超出时滚动 */
+            line-height: 24px;
+            color: #1c2128;
+            font-family: Roboto, sans-serif;
+            font-size: 16px;
+            border: none;
+            outline: none;
+            background: transparent;
+            resize: none;
+        }
+
+        .send-button {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            box-shadow: inset 0px 0px 2px 0px #ffffff, inset 0px 0px 3px 0px #ffffff;
+            padding: 8px;
+            background-image: linear-gradient(90deg, #00ee46 3.94%, #428dff 95.29%);
+            cursor: pointer;
+            border: none;
+            margin-top: 0px; /* 移除顶部间距，保持与容器对齐 */
+            height: 40px;
+        }
+
+        .arrow-up-icon {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+        }
+        /* 隐藏不显示的步骤 */
+        .step-content {
+            display: none;
+            flex-direction: column;
+            gap: 12px;
+            width: 100%;
+        }
+
+        .step-content.active {
+            display: flex;
+        }
+
+        .result-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            border-radius: 24px 4px 24px 24px;
+            box-shadow: -4px -4px 16px 0px #00e9441f, 4px 4px 16px 0px #0066ff1f;
+            background: #ffffff;
+            padding: 16px;
+            width: 100%;
+            max-width: 680px;
+            align-self: flex-start;
+            overflow: hidden;
+            row-gap: 8px;
+            animation: slideUpFadeIn 0.4s ease-out forwards;
+        }
+
+        .result-card .home9Fill {
+            flex-shrink: 0;
+            width: 16px;
+            height: 16px;
+            overflow: hidden;
+        }
+
+        .result-card .analysisCompleted {
+            flex-shrink: 0;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #1c2128;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .result-card .frame1000002958 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 8px;
+        }
+
+        .result-card .checkboxCircleFill {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            overflow: hidden;
+        }
+
+        .result-card .frame1000003174 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 8px;
+        }
+
+        .result-card .tagProjectType {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            border-radius: 5px;
+            background: #1578d0;
+            padding: 2px;
+        }
+
+        .result-card .tagProjectType .frame {
+            width: 19px;
+            height: 19px;
+            overflow: hidden;
+        }
+
+        .result-card .newSystem {
+            flex-shrink: 0;
+            line-height: 28px;
+            letter-spacing: 0;
+            color: #1c2128;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .result-card .instance {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 4px;
+            border-radius: 8px;
+            background: #f5f5f7;
+            padding: 4px;
+            width: fit-content;
+            min-width: 357px;
+            max-width: 100%;
+            height: 36px;
+            align-self: flex-start;
+            white-space: nowrap;
+        }
+
+        .result-card .singleTab {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 4px;
+            border-radius: 4px;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+            background: #ffffff;
+            padding: 4px 8px;
+            cursor: pointer;
+        }
+
+        .result-card .tab {
+            flex-shrink: 0;
+            padding: 4px 8px;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #5f6975;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            margin: 0;
+            cursor: pointer;
+            user-select: none;
+            white-space: nowrap;
+        }
+
+        .result-card .singleTab .tab {
+            padding: 0;
+            color: #1c2128;
+        }
+
+        .result-card .frame1000003158 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            border-radius: 8px;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+            background: #ffffff;
+            overflow: hidden;
+        }
+
+        .result-card .frame1000003162 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            justify-content: flex-end;
+            padding: 8px;
+            backdrop-filter: blur(12px);
+            gap: 8px;
+        }
+
+        .result-card .a132KW30Panels3000KW {
+            flex-grow: 1;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: #3ec064;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .result-card .frame1000003156 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: flex-start;
+            justify-content: flex-end;
+            column-gap: 8px;
+        }
+
+        .result-card .checkboxMultipleBlan {
+            flex-shrink: 0;
+            width: 12px;
+            height: 12px;
+            overflow: hidden;
+        }
+
+        .result-card .frame1000003156 .instance2,
+        .result-card .frame1000003156 .instance3 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            column-gap: 4px;
+            border-radius: 4px;
+        }
+
+        .result-card .frame1000003156 .instance2 {
+            border: 1px solid #e2e6ec;
+            background: #ffffff;
+            padding: 3px 7px;
+        }
+
+        .result-card .frame1000003156 .instance3 {
+            background: #1578d0;
+            padding: 4px 8px;
+        }
+
+        .result-card .frame1000003156 .button,
+        .result-card .frame1000003158 .button2 {
+            flex-shrink: 0;
+            line-height: 16px;
+            letter-spacing: 0;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .result-card .frame1000003156 .button {
+            color: #1578d0;
+        }
+
+        .result-card .frame1000003158 .button2 {
+            color: #ffffff;
+        }
+
+        .result-card .frame1000002970 {
+            position: relative;
+            flex-shrink: 0;
+            align-self: stretch;
+            border-radius: 8px;
+            background: #ffffff;
+            aspect-ratio: 648 / 486;
+            overflow: hidden;
+        }
+
+        .result-card .image8 {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding-bottom: 8px;
+            background-image: url("./.figma/image/mnil9axm-gr0k4ah.png"),
+                url("./.figma/image/mnil9axm-2ku5b9v.png");
+            background-position: center, center;
+            background-size: cover, cover;
+            background-repeat: no-repeat;
+        }
+
+        .result-card .frame1000003178 {
+            display: flex;
+            align-items: center;
+            align-self: stretch;
+            justify-content: space-between;
+            padding: 8px;
+        }
+
+        .result-card .frame1000003178 .instance4 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 4px;
+            border-radius: 8px;
+            background: #f5f5f7;
+            padding: 4px;
+        }
+
+        .result-card .frame1000003178 .singleTab2 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 4px;
+            border-radius: 4px;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+            background: #ffffff;
+            padding: 4px 8px;
+        }
+
+        .result-card .frame1000003178 .singleTab3 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 4px;
+            border-radius: 4px;
+            padding: 4px 8px;
+        }
+
+        .result-card .frame1000003176 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 8px;
+        }
+
+        .result-card .frame1000003160 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            column-gap: 10px;
+            border-radius: 999px;
+            background: #00000066;
+            padding: 8px;
+            overflow: hidden;
+            backdrop-filter: blur(6px);
+        }
+
+        .result-card .frame1000002968 {
+            position: absolute;
+            left: 8px;
+            bottom: 8px;
+            display: inline-flex;
+            align-items: center;
+            column-gap: 4px;
+        }
+
+        .result-card .instance5 {
+            display: flex;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            align-items: flex-start;
+            padding: 19px 11px 3px;
+            width: 80px;
+            height: 80px;
+            overflow: hidden;
+        }
+
+        .result-card .a2D {
+            position: relative;
+            border-radius: 799px;
+            background: #111111b2;
+            width: 58px;
+            height: 58px;
+            transform: rotate(-45deg);
+        }
+
+        .result-card .frame1000003166 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 4px;
+            padding-top: 4px;
+        }
+
+        .result-card .frame1000003168 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            border-radius: 8px;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+            background: #ffffff;
+            overflow: hidden;
+        }
+
+        .result-card .frame1000003175 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: stretch;
+            gap: 8px;
+            width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-snap-type: none;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            cursor: grab;
+        }
+
+        .result-card .frame1000003175::-webkit-scrollbar {
+            display: none;
+        }
+
+        .result-card .frame1000003175.is-dragging {
+            cursor: grabbing;
+        }
+
+        .result-card .frame1000003175 > div {
+            flex: 0 0 auto;
+            width: 200px;
+        }
+
+        .result-card .frame1000003171,
+        .result-card .frame1000003169,
+        .result-card .frame1000003170,
+        .result-card .frame10000031725 {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            border-radius: 8px;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+            background: #ffffff;
+            overflow: hidden;
+        }
+
+        .result-card .frame1000003171,
+        .result-card .frame1000003169,
+        .result-card .frame1000003170,
+        .result-card .frame10000031725 {
+            width: 200px;
+            height: 292px;
+        }
+
+        .result-card .img111 {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            display: block;
+        }
+
+        .result-card .frame1000003171 .img111,
+        .result-card .frame1000003169 .img111,
+        .result-card .frame1000003170 .img111,
+        .result-card .frame10000031725 .img111 {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+        }
+
+        .result-card .frame1000003173,
+        .result-card .frame10000031732,
+        .result-card .frame10000031733,
+        .result-card .frame10000031734 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            padding: 8px;
+            height: 92px;
+            row-gap: 4px;
+        }
+
+        .result-card .frame1000003173 .goodWeEsa32KWhBatter,
+        .result-card .frame10000031732 .goodWeEsa32KWhBatter,
+        .result-card .frame10000031733 .goodWeEsa32KWhBatter,
+        .result-card .frame10000031734 .goodWeEsa32KWhBatter {
+            flex-grow: 1;
+            align-self: stretch;
+            width: 184px;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: #1c2128;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .result-card .frame1000003172,
+        .result-card .frame10000031722,
+        .result-card .frame10000031723,
+        .result-card .frame10000031724 {
+            display: flex;
+            position: relative;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 8px;
+            border-width: 0px 0px 0px 2px;
+            border-style: solid;
+            border-radius: 4px;
+            border-color: #ffffffd6;
+            padding: 4px 8px 4px 6px;
+            background-image: linear-gradient(180deg, #ffffff 0%, #ffffffe5 100%);
+            backdrop-filter: blur(2px);
+        }
+
+        .result-card .frame1000003171 .frame1000003172 {
+            background-color: #034073;
+        }
+
+        .result-card .frame1000003169 .frame10000031722 {
+            background-color: #e70013;
+        }
+
+        .result-card .frame1000003170 .frame10000031723 {
+            background-color: #15a7e0;
+        }
+
+        .result-card .frame10000031725 .frame10000031724 {
+            background-color: #ffc000;
+        }
+
+        .result-card .frame1000003171 .frame1000003172 .thumbUpFill,
+        .result-card .frame1000003169 .frame10000031722 .thumbUpFill,
+        .result-card .frame1000003170 .frame10000031723 .thumbUpFill,
+        .result-card .frame10000031725 .frame10000031724 .thumbUpFill {
+            position: absolute;
+            top: 6px;
+            left: 6px;
+            flex-shrink: 0;
+            width: 12px;
+            height: 12px;
+            overflow: hidden;
+        }
+
+        .result-card .frame1000003171 .frame1000003172 .establishedExpertise,
+        .result-card .frame1000003169 .frame10000031722 .establishedExpertise2,
+        .result-card .frame1000003170 .frame10000031723 .establishedExpertise3,
+        .result-card .frame10000031725 .frame10000031724 .establishedExpertise4 {
+            flex-grow: 1;
+            width: 168px;
+            line-height: 16px;
+            letter-spacing: 0;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-style: italic;
+            margin: 0;
+            padding-left: 14px;
+        }
+
+        .result-card .frame1000003171 .frame1000003172 .establishedExpertise {
+            color: #034073;
+        }
+
+        .result-card .frame1000003169 .frame10000031722 .establishedExpertise2 {
+            color: #e70013;
+        }
+
+        .result-card .frame1000003170 .frame10000031723 .establishedExpertise3 {
+            color: #15a7e0;
+        }
+
+        .result-card .frame10000031725 .frame10000031724 .establishedExpertise4 {
+            color: #ffc000;
+        }
+
+        .result-card .aAiBasedAssessmentFi {
+            flex-shrink: 0;
+            align-self: stretch;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: #9ca3af;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .result-card .frame1000002993 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            row-gap: 8px;
+        }
+
+        .result-card .instance6 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            justify-content: center;
+            column-gap: 4px;
+            border-radius: 4px;
+            box-shadow: inset 0px 0px 3px 0px #ffffff;
+            padding: 6px 12px;
+            background-image: linear-gradient(90deg, #00ee46 3.94%, #428dff 95.29%);
+        }
+
+        .result-card .button3 {
+            flex-shrink: 0;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .result-card .instance7 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            justify-content: center;
+            column-gap: 4px;
+            border: 1px solid #e2e6ec;
+            border-radius: 4px;
+            background: #ffffff;
+            padding: 5px 11px;
+        }
+
+        .result-card .button4 {
+            flex-shrink: 0;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #1578d0;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .result-card .frame1000003165 {
+            display: flex;
+            position: relative;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            box-shadow: 0 1px #e2e6ec;
+        }
+
+        .result-card .frame1000003163,
+        .result-card .frame1000003164 {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            align-items: flex-start;
+        }
+
+        .result-card .frame1000003163 {
+            border-right: 1px solid #e2e6ec;
+            background-color: #3ec064;
+            background-image: linear-gradient(#fffffff5, #fffffff5);
+        }
+
+        .result-card .frame1000003164 {
+            background-color: #ea841e;
+            background-image: linear-gradient(#fffffff5, #fffffff5);
+        }
+
+        .result-card .frame2,
+        .result-card .frame5 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 4px;
+            padding: 8px;
+        }
+
+        .result-card .frame2 {
+            background-color: #3ec064;
+            background-image: linear-gradient(90deg, #ffffff00 0%, #ffffff80 100%);
+        }
+
+        .result-card .frame5 {
+            justify-content: flex-end;
+            background-color: #ea841e;
+            background-image: linear-gradient(90deg, #ffffff80 0%, #ffffff00 100%);
+        }
+
+        .result-card .frame1000003088,
+        .result-card .frame10000030882 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            padding: 8px;
+            row-gap: 2px;
+        }
+
+        .result-card .frame3,
+        .result-card .frame4,
+        .result-card .frame6,
+        .result-card .frame7 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            padding: 0 8px 8px;
+            row-gap: 2px;
+        }
+
+        .result-card .frame4,
+        .result-card .frame7 {
+            overflow: hidden;
+        }
+
+        .result-card .netInvestment,
+        .result-card .netInvestment2,
+        .result-card .extraCost {
+            line-height: 16px;
+            letter-spacing: 0;
+            font-size: 12px;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            margin: 0;
+            color: #1c2128;
+        }
+
+        .result-card .bookNow {
+            line-height: 20px;
+            color: #ffffff;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            font-style: italic;
+            margin: 0;
+        }
+
+        .result-card .a1000015000,
+        .result-card .incl1377Rebate {
+            color: #3ec064;
+            margin: 0;
+        }
+
+        .result-card .a1240017400,
+        .result-card .incl13377Rebate {
+            color: #ea841e;
+            margin: 0;
+            text-align: right;
+        }
+
+        .result-card .a255 {
+            color: #3ec064;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .result-card .a205 {
+            color: #ea841e;
+            font-weight: 700;
+            margin: 0;
+            text-align: right;
+        }
+
+        .result-card .a1000015000,
+        .result-card .a1240017400 {
+            line-height: 24px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .result-card .a255,
+        .result-card .a205 {
+            line-height: 20px;
+            font-size: 14px;
+        }
+
+        .result-card .frame8 {
+            display: inline-flex;
+            position: absolute;
+            top: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            box-shadow: 0px 0px 2px 0px #00396714, 0px 2px 4px 0px #00396714;
+            background: #ffffff;
+            padding: 4px 8px;
+            width: 71px;
+            height: 42px;
+            overflow: hidden;
+            row-gap: 2px;
+        }
+
+        .result-card .frame8 .extraCost {
+            white-space: nowrap;
+        }
+
+        .result-card .a2400 {
+            line-height: 16px;
+            letter-spacing: 0;
+            font-size: 12px;
+            font-weight: 700;
+            color: #ea841e;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+
+        .result-card .frame1000003152 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            justify-content: center;
+            padding: 8px;
+            row-gap: 4px;
+        }
+
+        .result-card .a28003500Year {
+            line-height: 20px;
+            color: #1c2128;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .result-card .aPricesReflectCurren {
+            align-self: stretch;
+            padding: 8px;
+            text-align: center;
+            line-height: 16px;
+            color: #9ca3af;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .result-card .frame1000003164 .netInvestment2,
+        .result-card .frame1000003164 .extraCost {
+            text-align: right;
+        }
+
+        .result-card .frame1000003164 .frame5,
+        .result-card .frame1000003164 .frame10000030882 {
+            align-items: flex-end;
+        }
+
+        .result-card .frame1000003164 .frame6,
+        .result-card .frame1000003164 .frame7 {
+            align-items: flex-end;
+        }
+
+        .result-card .rectangle4516,
+        .result-card .rectangle4517,
+        .result-card .rectangle4518,
+        .result-card .rectangle4519,
+        .result-card .rectangle4525,
+        .result-card .rectangle4526 {
+            position: absolute;
+        }
+
+        .result-card .rectangle4516 {
+            top: 25px;
+            left: 11px;
+            width: 18px;
+            height: 8px;
+        }
+
+        .result-card .rectangle4517 {
+            top: 25px;
+            left: 29px;
+            width: 18px;
+            height: 8px;
+            transform: rotate(-90deg);
+        }
+
+        .result-card .rectangle4519 {
+            top: 34px;
+            left: 20px;
+            width: 18px;
+            height: 8px;
+            transform: rotate(180deg);
+        }
+
+        .result-card .rectangle4518 {
+            top: 16px;
+            left: 20px;
+            width: 18px;
+            height: 8px;
+            transform: rotate(90deg);
+        }
+
+        .result-card .rectangle4525 {
+            top: -6px;
+            left: 18px;
+            width: 18px;
+            height: 49px;
+            transform: rotate(45deg);
+        }
+
+        .result-card .rectangle4526 {
+            top: 7px;
+            left: 31px;
+            width: 18px;
+            height: 49px;
+            transform: rotate(45deg);
+        }
+
+        .result-card .rectangle4524 {
+            position: absolute;
+            top: -6px;
+            left: 37px;
+            background: #ffffffcc;
+            width: 26px;
+            height: 26px;
+        }
+
+        .result-card .e,
+        .result-card .w,
+        .result-card .n,
+        .result-card .s {
+            display: flex;
+            position: absolute;
+            align-items: center;
+            justify-content: center;
+            width: 8px;
+            height: 8px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .result-card .e {
+            top: 25px;
+            left: 46px;
+        }
+
+        .result-card .w {
+            top: 25px;
+            left: 3px;
+        }
+
+        .result-card .n {
+            top: 3px;
+            left: 25px;
+            color: #ff3c3c;
+        }
+
+        .result-card .s {
+            top: 46px;
+            left: 25px;
+        }
+
+        .result-card .top {
+            position: absolute;
+            top: 1px;
+            left: 41px;
+            width: 19px;
+            height: 13px;
+            line-height: 13px;
+            letter-spacing: 0;
+            color: #1c2128;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-section">
+            <div class="header-content">
+                <div class="aEmily1">
+                    <div class="ellipse38">
+                        <video autoplay muted loop playsinline preload="auto" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; transform: scale(1.6);">
+                            <source src="./demo演示素材/Default.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p class="emilyHomeSolarPotent">Emily - Home Solar Potential Explorer</p>
+                    <p class="getATailoredPlanIn60">Get a tailored plan in 60 seconds</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="chat-content-inner">
+                <!-- AI 分析的主卡片 -->
+                <div class="ai-card" id="aiCard">
+                <!-- Card Header -->
+                <div class="ai-card-header">
+                    <img src="./.figma/image/mnhaqk0y-3gv316i.svg" alt="AI Icon">
+                    <span>AI Analyzing</span>
+                </div>
+
+                <!-- 3D Image Area -->
+                <div class="ai-card-image-box">
+                    <video autoplay muted loop playsinline preload="auto">
+                        <source src="./demo演示素材/emily%20loading%20square_v3.20-1.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- 提取出来使其常驻显示的进度列表 -->
+                <div class="tailor-plan-box" id="analysisProgressContainer">
+                    <span class="tailor-title">Smart analysis in progress</span>
+                    <div class="analysis-progress-list">
+                        <div class="progress-item">
+                            <img class="progress-icon" src="./.figma/image/mnhav6qj-88ly1h8.svg">
+                            <span>Analyzing roof area</span>
+                        </div>
+                        <div class="progress-item progress-item--pending">
+                            <img class="progress-icon" src="./.figma/image/mnhav6qj-88ly1h8.svg">
+                            <span>Evaluating sun exposure</span>
+                        </div>
+                        <div class="progress-item progress-item--hidden">
+                            <img class="progress-icon" src="./.figma/image/mnhav6qj-88ly1h8.svg">
+                            <span>Calculating optimal system size</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="separator-line"></div>
+
+                <!-- Step 0: Initial Analysis Progress -->
+                <div class="step-content active" id="step0">
+                    <div class="tailor-plan-box">
+                        <span class="tailor-title">Want a more tailored plan?</span>
+                        <p class="tailor-desc">Tell us your energy habits while you wait — it only takes 10 seconds!</p>
+                    </div>
+
+                    <div class="card-footer-buttons">
+                        <button class="btn-next" onclick="chooseTailorPlan()">
+                            Yes, tailor my plan
+                        </button>
+                        <button class="btn-skip" onclick="chooseJustWait()">
+                            No, just wait
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 1: Electricity Bill -->
+                <div class="step-content" id="step1">
+                    <div class="step-header">
+                        <span class="step-title">Step 1/3</span>
+                        <span class="step-subtitle">Electricity Bill</span>
+                    </div>
+                    <p class="question-text">What's your average quarterly electricity bill?</p>
+                    <div class="options-list" data-checked="./.figma/image/mnhaq3e1-aq8tf20.svg" data-unchecked="./.figma/image/mnhaq3e1-59l85ax.svg">
+                        <div class="option-item selected" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <span class="option-text-main">Under $300</span>
+                            </div>
+                            <img src="./.figma/image/mnhaq3e1-aq8tf20.svg" class="check-icon">
+                        </div>
+                        <div class="option-item" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <span class="option-text-main">$300 - $500</span>
+                            </div>
+                            <img src="./.figma/image/mnhaq3e1-59l85ax.svg" class="check-icon">
+                        </div>
+                        <div class="option-item" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <span class="option-text-main">$500 - $800</span>
+                            </div>
+                            <img src="./.figma/image/mnhaq3e1-59l85ax.svg" class="check-icon">
+                        </div>
+                        <div class="option-item" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <span class="option-text-main">Over $800</span>
+                            </div>
+                            <img src="./.figma/image/mnhaq3e1-59l85ax.svg" class="check-icon">
+                        </div>
+                    </div>
+                    <div class="card-footer-buttons">
+                        <button class="btn-next" onclick="goToStep(2)">
+                            Next
+                            <img src="./.figma/image/mnhaq3e1-o2vdgcp.svg" style="width:16px;height:16px;">
+                        </button>
+                        <button class="btn-skip" onclick="goToStep(2)">Skip for now</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Usage Pattern -->
+                <div class="step-content" id="step2">
+                    <div class="step-header">
+                        <span class="step-title">Step 2/3</span>
+                        <span class="step-subtitle">Usage Pattern</span>
+                    </div>
+                    <p class="question-text">When do you use the most power?</p>
+                    <div class="options-list" data-checked="./.figma/image/mnhaqk0y-nqpzn3k.svg" data-unchecked="./.figma/image/mnhaqk0y-i9vfv2s.svg">
+                        <div class="option-item selected" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <img src="./.figma/image/mnhaqk0y-s25pp7r.svg" style="width:24px;height:24px;">
+                                <span class="option-text-main">Daytime (Work from home)</span>
+                            </div>
+                            <img src="./.figma/image/mnhaqk0y-nqpzn3k.svg" class="check-icon">
+                        </div>
+                        <div class="option-item" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <img src="./.figma/image/mnhaqk0y-zpbpvnc.svg" style="width:24px;height:24px;">
+                                <span class="option-text-main">Balanced all day</span>
+                            </div>
+                            <img src="./.figma/image/mnhaqk0y-i9vfv2s.svg" class="check-icon">
+                        </div>
+                        <div class="option-item" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <img src="./.figma/image/mnhaqk0y-2y8eh5a.svg" style="width:24px;height:24px;">
+                                <span class="option-text-main">Evening & Night</span>
+                            </div>
+                            <img src="./.figma/image/mnhaqk0y-i9vfv2s.svg" class="check-icon">
+                        </div>
+                    </div>
+                    <div class="card-footer-buttons">
+                        <button class="btn-next" onclick="goToStep(3)">
+                            Next
+                            <img src="./.figma/image/mnhaq3e1-o2vdgcp.svg" style="width:16px;height:16px;">
+                        </button>
+                        <button class="btn-skip" onclick="goToStep(3)">Skip for now</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Hardware Preference -->
+                <div class="step-content" id="step3">
+                    <div class="step-header">
+                        <span class="step-title">Step 3/3</span>
+                        <span class="step-subtitle">Hardware Preference</span>
+                    </div>
+                    <p class="question-text">What's your hardware preference?</p>
+                    <div class="options-list" data-checked="./.figma/image/mnhaqpi6-s2qxvqg.svg" data-unchecked="./.figma/image/mnhaqpi6-srv7t62.svg">
+                        <div class="option-item selected" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <img src="./.figma/image/mnhaqpi6-9gdun3o.svg" style="width:24px;height:24px;">
+                                <div style="display:flex;flex-direction:column;">
+                                    <span class="option-text-main">Smart Tech & Experience</span>
+                                    <span class="option-text-sub">Anker SOLIX, AlphaESS</span>
+                                </div>
+                            </div>
+                            <img src="./.figma/image/mnhaqpi6-s2qxvqg.svg" class="check-icon">
+                        </div>
+                        <div class="option-item" onclick="selectOption(this)">
+                            <div class="option-content">
+                                <img src="./.figma/image/mnhaqpi6-u2ur8zb.svg" style="width:24px;height:24px;">
+                                <div style="display:flex;flex-direction:column;">
+                                    <span class="option-text-main">Maximum ROI & Efficiency</span>
+                                    <span class="option-text-sub">GoodWe, Fox ESS</span>
+                                </div>
+                            </div>
+                            <img src="./.figma/image/mnhaqpi6-srv7t62.svg" class="check-icon">
+                        </div>
+                    </div>
+                    <div class="card-footer-buttons">
+                        <button class="btn-next" onclick="finishFlow()">
+                            Finish
+                            <img src="./.figma/image/mnhaq3e1-o2vdgcp.svg" style="width:16px;height:16px;">
+                        </button>
+                        <button class="btn-skip" onclick="finishFlow()">Skip for now</button>
+                    </div>
+                </div>
+
+                <div class="step-content" id="step4">
+                    <div class="tailor-plan-box">
+                        <span class="tailor-title">Analysis complete</span>
+                        <p class="tailor-desc">Moving to the next stage...</p>
+                    </div>
+                </div>
+                </div>
+
+                <!-- 拆分后的收集卡片 1: Electricity Bill -->
+                <div class="standalone-cards-container" id="standaloneCardsContainer" style="margin-top: 16px; display: none; flex-direction: column; gap: 16px; align-items: flex-start;">
+                    
+                    <div class="eb-card" id="billCollectionCard" style="display: none; padding: 16px; flex-direction: column; gap: 16px;">
+                        <!-- Step 1: Electricity Bill -->
+                        <div class="combined-step" id="c-step1" style="display: flex; flex-direction: column; gap: 16px;">
+                            <div class="eb-header">
+                                <img src="./.figma/image/mnju035d-sf66tkv.svg">
+                                <p>What's your average quarterly electricity bill?</p>
+                            </div>
+                            
+                            <div class="eb-tab-bar">
+                                <div class="eb-tab active" onclick="switchEbTab(this, 'range')">Select Range</div>
+                                <div class="eb-tab" onclick="switchEbTab(this, 'upload')">Upload Bill</div>
+                            </div>
+
+                            <!-- Panel: Select Range -->
+                            <div class="eb-content-panel eb-panel-range active" id="eb-panel-range">
+                                <div class="eb-options">
+                                    <div class="eb-option-item selected" onclick="selectEbOption(this)">
+                                        <span class="eb-option-text">Under $300</span>
+                                        <img src="./.figma/image/mnhaq3e1-aq8tf20.svg" class="check-icon">
+                                    </div>
+                                    <div class="eb-option-item" onclick="selectEbOption(this)">
+                                        <span class="eb-option-text">$300 - $500</span>
+                                        <img src="./.figma/image/mnhaq3e1-59l85ax.svg" class="check-icon">
+                                    </div>
+                                    <div class="eb-option-item" onclick="selectEbOption(this)">
+                                        <span class="eb-option-text">$500 - $800</span>
+                                        <img src="./.figma/image/mnhaq3e1-59l85ax.svg" class="check-icon">
+                                    </div>
+                                    <div class="eb-option-item" onclick="selectEbOption(this)">
+                                        <span class="eb-option-text">Over $800</span>
+                                        <img src="./.figma/image/mnhaq3e1-59l85ax.svg" class="check-icon">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Panel: Upload Bill -->
+                            <div class="eb-content-panel eb-panel-upload" id="eb-panel-upload">
+                                <div class="eb-upload-area" onclick="document.getElementById('hiddenFileInput').click()">
+                                    <img src="./.figma/image/mnju09cf-p1yw1cs.svg">
+                                    <div style="text-align: center;">
+                                        <div class="eb-upload-text-main" id="uploadTextMain">Click to upload or drag & drop</div>
+                                        <div class="eb-upload-text-sub" id="uploadTextSub">PDF, JPG, PNG (Max 10MB)</div>
+                                    </div>
+                                </div>
+                                <input type="file" id="hiddenFileInput" style="display: none;" accept=".pdf,.jpg,.jpeg,.png" onchange="handleFileUpload(this)">
+                            </div>
+
+                            <div class="card-footer-buttons" style="margin-top: 0;">
+                                <button class="btn-next" onclick="submitBillCard(this)">
+                                    Generate Plan
+                                    <img src="./.figma/image/mnjuvxl3-8ftftx7.svg" style="width:16px;height:16px;">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 拆分后的收集卡片 2: Usage Pattern -->
+                    <div class="eb-card" id="usageCollectionCard" style="display: none; padding: 16px; flex-direction: column; gap: 16px;">
+                        <!-- Step 2: Usage Pattern -->
+                        <div class="combined-step" id="c-step2" style="display: flex; flex-direction: column; gap: 16px;">
+                            <div class="eb-header">
+                                <img src="./.figma/image/mnjuvxl3-wo7yyt5.svg">
+                                <p>When do you use the most power?</p>
+                            </div>
+                            
+                            <div class="options-list" data-checked="./.figma/image/mnjuvxl3-qsdjw7l.svg" data-unchecked="./.figma/image/mnjuvxl3-nel546b.svg">
+                                <div class="option-item selected" onclick="selectOption(this)">
+                                    <div class="option-content">
+                                        <img src="./.figma/image/mnjuvxl3-40hmmk7.svg" style="width:24px;height:24px;">
+                                        <span class="option-text-main">Daytime (Work from home)</span>
+                                    </div>
+                                    <img src="./.figma/image/mnjuvxl3-qsdjw7l.svg" class="check-icon">
+                                </div>
+                                <div class="option-item" onclick="selectOption(this)">
+                                    <div class="option-content">
+                                        <img src="./.figma/image/mnjuvxl3-makr4di.svg" style="width:24px;height:24px;">
+                                        <span class="option-text-main">Balanced all day</span>
+                                    </div>
+                                    <img src="./.figma/image/mnjuvxl3-nel546b.svg" class="check-icon">
+                                </div>
+                                <div class="option-item" onclick="selectOption(this)">
+                                    <div class="option-content">
+                                        <img src="./.figma/image/mnjuvxl3-k3t9d6a.svg" style="width:24px;height:24px;">
+                                        <span class="option-text-main">Evening & Night</span>
+                                    </div>
+                                    <img src="./.figma/image/mnjuvxl3-nel546b.svg" class="check-icon">
+                                </div>
+                            </div>
+
+                            <div class="card-footer-buttons" style="margin-top: 0;">
+                                <button class="btn-next" onclick="submitUsageCard(this)">
+                                    Generate Plan
+                                    <img src="./.figma/image/mnjuvxl3-8ftftx7.svg" style="width:16px;height:16px;">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 底部输入框 -->
+        <div class="chat-input-wrapper">
+            <div class="chat-input-container">
+                <textarea id="chatInput" class="chat-input-field" placeholder="Chat with Emily..." rows="1"></textarea>
+                <button id="sendBtn" class="send-button">
+                    <img src="./.figma/image/mnhaequq-r9frgo4.svg" class="arrow-up-icon" />
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <template id="resultCardTemplate">
+        <div class="result-card frame1000003154">
+            <div class="frame1000002958">
+                <img src="./.figma/image/mnil9axi-aol1zgw.svg" class="checkboxCircleFill" />
+                <p class="analysisCompleted">Analysis Completed</p>
+            </div>
+            <div class="frame1000003174">
+                <div class="tagProjectType">
+                    <img src="./.figma/image/mnil9axi-tmszcog.svg" class="frame" />
+                </div>
+                <p class="newSystem">New System</p>
+            </div>
+            <div class="instance">
+                <div class="singleTab">
+                    <p class="tab" role="button" tabindex="0">Rebate Maximiser</p>
+                </div>
+                <p class="tab" role="button" tabindex="0">High Performer</p>
+                <p class="tab" role="button" tabindex="0">Smart Starter</p>
+            </div>
+            <div class="frame1000003158">
+                <div class="frame1000003162">
+                    <p class="a132KW30Panels3000KW">13.2kW (≈ 30 panels) + 30.00kWh Battery</p>
+                    <div class="frame1000003156">
+                        <div class="instance2">
+                            <img src="./.figma/image/mnil9axi-hp95pub.svg" class="checkboxMultipleBlan" />
+                            <p class="button">Copy</p>
+                        </div>
+                        <div class="instance3">
+                            <img src="./.figma/image/mnil9axi-05rw3j6.svg" class="checkboxMultipleBlan" />
+                            <p class="button2">Share Poster</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="frame1000002970">
+                    <div class="image8">
+                        <div class="frame1000003178">
+                            <div class="instance4">
+                                <div class="singleTab2">
+                                    <img src="./.figma/image/mnil9axi-hhooo0g.svg" class="home9Fill" />
+                                </div>
+                                <div class="singleTab3">
+                                    <img src="./.figma/image/mnil9axi-9xr1stb.svg" class="home9Fill" />
+                                </div>
+                            </div>
+                            <div class="frame1000003176">
+                                <div class="frame1000003160">
+                                    <img src="./.figma/image/mnil9axi-pr0v42y.svg" class="home9Fill" />
+                                </div>
+                                <div class="frame1000003160">
+                                    <img src="./.figma/image/mnil9axi-b0h9vfm.svg" class="home9Fill" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="frame1000002968">
+                            <img src="./.figma/image/mnil9axi-5xvqm9h.svg" class="home9Fill" />
+                            <p class="button2">Drag to rotate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame1000003166">
+                <img src="./.figma/image/mnil9axi-fhf9ejk.svg" class="home9Fill" />
+                <p class="analysisCompleted">Rebate Reduction Alert</p>
+            </div>
+            <div class="frame1000003168">
+                <div class="frame1000003165">
+                    <div class="frame1000003163">
+                        <div class="frame2">
+                            <img src="./.figma/image/mnil9axi-bdzbsih.svg" class="home9Fill" />
+                            <p class="bookNow">Book Now</p>
+                        </div>
+                        <div class="frame1000003088">
+                            <p class="netInvestment">Net Investment</p>
+                            <p class="a1000015000">$10,000 – $15,000</p>
+                            <p class="incl1377Rebate">incl. $1,377 Rebate</p>
+                        </div>
+                        <div class="frame3">
+                            <p class="netInvestment">IRR</p>
+                            <p class="a255">≈ 25.5%</p>
+                        </div>
+                        <div class="frame4">
+                            <p class="netInvestment">Payback</p>
+                            <p class="a255">3.0 - 3.9 years</p>
+                        </div>
+                    </div>
+                    <div class="frame1000003164">
+                        <div class="frame5">
+                            <p class="bookNow">After May 1st</p>
+                            <img src="./.figma/image/mnil9axj-qfxqmv6.svg" class="home9Fill" />
+                        </div>
+                        <div class="frame10000030882">
+                            <p class="netInvestment2">Net Investment</p>
+                            <p class="a1240017400">$12,400 - $17,400</p>
+                            <p class="incl13377Rebate">incl. $13,377 Rebate</p>
+                        </div>
+                        <div class="frame6">
+                            <p class="netInvestment2">IRR</p>
+                            <p class="a205">≈ 20.5%</p>
+                        </div>
+                        <div class="frame7">
+                            <p class="netInvestment2">Payback</p>
+                            <p class="a205">4.5 - 5.4 years</p>
+                        </div>
+                    </div>
+                    <div class="frame8">
+                        <p class="a2400">+$2,400</p>
+                        <p class="extraCost">Extra Cost</p>
+                    </div>
+                </div>
+                <div class="frame1000003152">
+                    <p class="extraCost">Annual Bill Savings</p>
+                    <p class="a28003500Year">$2,800 – $3,500 / year</p>
+                </div>
+                <p class="aPricesReflectCurren">*Prices reflect current rebates. Future values are estimates. Final costs subject to change.</p>
+            </div>
+            <div class="frame1000003166">
+                <img src="./.figma/image/mnil9axj-tz5mjmm.svg" class="home9Fill" />
+                <p class="analysisCompleted">Australia's Top Rated Hardware</p>
+            </div>
+            <div class="frame1000003175">
+                <div class="frame1000003171">
+                    <img src="./demo演示素材/hardware image/foxess.png" class="img111" />
+                    <div class="frame1000003173">
+                        <p class="goodWeEsa32KWhBatter">CQ6 54kWh full stack</p>
+                        <div class="frame1000003172">
+                            <p class="establishedExpertise">Peak energy in minimal height.</p>
+                            <img src="./.figma/image/mnil9axj-gvapgmm.svg" class="thumbUpFill" />
+                        </div>
+                    </div>
+                </div>
+                <div class="frame1000003169">
+                    <img src="./demo演示素材/hardware image/goodwe.png" class="img111" />
+                    <div class="frame10000031732">
+                        <p class="goodWeEsa32KWhBatter">GoodWe ESA 32kWh batteries with 1P inverter</p>
+                        <div class="frame10000031722">
+                            <p class="establishedExpertise2">Established expertise, reliable performance.</p>
+                            <img src="./.figma/image/mnil9axj-dwf9gwq.svg" class="thumbUpFill" />
+                        </div>
+                    </div>
+                </div>
+                <div class="frame1000003170">
+                    <img src="./demo演示素材/hardware image/anker.png" class="img111" />
+                    <div class="frame10000031733">
+                        <p class="goodWeEsa32KWhBatter">Anker 15kWh batteries with 1P inverter</p>
+                        <div class="frame10000031723">
+                            <p class="establishedExpertise3">Consumer-tech innovation for home storage.</p>
+                            <img src="./.figma/image/mnil9axj-cyi7y3l.svg" class="thumbUpFill" />
+                        </div>
+                    </div>
+                </div>
+                <div class="frame10000031725">
+                    <img src="./demo演示素材/hardware image/alphaess.png" class="img111" />
+                    <div class="frame10000031734">
+                        <p class="goodWeEsa32KWhBatter">M5-S 5kw with 13.99kWh battery</p>
+                        <div class="frame10000031724">
+                            <p class="establishedExpertise4">The VPP-ready choice across Australia.</p>
+                            <img src="./.figma/image/mnil9axj-3aun4a3.svg" class="thumbUpFill" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="aAiBasedAssessmentFi">*AI-based assessment. Final pricing subject to installer site survey.</p>
+            <div class="frame1000002993">
+                <div class="instance6">
+                    <img src="./.figma/image/mnil9axj-bcgczs1.svg" class="home9Fill" />
+                    <p class="button3">Request For Quote</p>
+                </div>
+                <div class="instance7">
+                    <img src="./.figma/image/mnil9axj-pxlx62h.svg" class="home9Fill" />
+                    <p class="button4">Restart</p>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script>
+        // 修改 marked 配置，使其渲染的所有链接都默认新开标签页打开
+        const renderer = new marked.Renderer();
+        renderer.link = function(href, title, text) {
+            let out = `<a href="${href}" target="_blank" rel="noopener noreferrer"`;
+            if (title) {
+                out += ` title="${title}"`;
+            }
+            out += `>${text}</a>`;
+            return out;
+        };
+        marked.setOptions({
+            renderer: renderer
+        });
+
+        const PROGRESS_ICON_CHECKED = './.figma/image/mnhav6qj-3jr91kx.svg';
+        const PROGRESS_ICON_SPINNER = './.figma/image/mnhav6qj-88ly1h8.svg';
+        let analysisProgressStarted = false;
+        let stageTransitionTimer = null;
+        let hasReplacedToResultCard = false;
+
+        function getProgressItems() {
+            // 之前是找 '#step0 .analysis-progress-list'，因为被提取出来了，所以要改一下选择器
+            const list = document.querySelector('#analysisProgressContainer .analysis-progress-list');
+            if (!list) return [];
+            return Array.from(list.querySelectorAll('.progress-item'));
+        }
+
+        function setProgressState(index, state) {
+            const items = getProgressItems();
+            const item = items[index];
+            if (!item) return;
+
+            const img = item.querySelector('img');
+            item.classList.remove('progress-item--hidden', 'progress-item--pending');
+            if (img) {
+                img.classList.remove('progress-icon--spinner');
+            }
+
+            if (state === 'hidden') {
+                item.classList.add('progress-item--hidden');
+                return;
+            }
+
+            if (!img) return;
+
+            if (state === 'pending') {
+                item.classList.add('progress-item--pending');
+                img.src = PROGRESS_ICON_SPINNER;
+                return;
+            }
+
+            if (state === 'active') {
+                img.src = PROGRESS_ICON_SPINNER;
+                img.classList.add('progress-icon--spinner');
+                return;
+            }
+
+            if (state === 'done') {
+                img.src = PROGRESS_ICON_CHECKED;
+            }
+        }
+
+        function ensureProgressAtThird() {
+            setProgressState(0, 'done');
+            setProgressState(1, 'done');
+            setProgressState(2, 'active');
+        }
+
+        function startAnalysisProgress() {
+            if (analysisProgressStarted) return;
+            analysisProgressStarted = true;
+
+            setProgressState(0, 'active');
+            setProgressState(1, 'pending');
+            setProgressState(2, 'hidden');
+
+            window.setTimeout(() => {
+                setProgressState(0, 'done');
+                setProgressState(1, 'active');
+            }, 1200);
+
+            window.setTimeout(() => {
+                setProgressState(1, 'done');
+                setProgressState(2, 'active');
+            }, 2400);
+        }
+
+        function switchEbTab(element, tabType) {
+            const card = element.closest('.eb-card');
+            const rangeTab = card.querySelector('.eb-tab:nth-child(1)');
+            const uploadTab = card.querySelector('.eb-tab:nth-child(2)');
+            const rangePanel = card.querySelector('.eb-panel-range');
+            const uploadPanel = card.querySelector('.eb-panel-upload');
+
+            if (tabType === 'range') {
+                rangeTab.classList.add('active');
+                uploadTab.classList.remove('active');
+                rangePanel.classList.add('active');
+                uploadPanel.classList.remove('active');
+            } else {
+                uploadTab.classList.add('active');
+                rangeTab.classList.remove('active');
+                uploadPanel.classList.add('active');
+                rangePanel.classList.remove('active');
+            }
+        }
+
+        function selectEbOption(element) {
+            const parent = element.closest('.eb-options');
+            const checkedIcon = './.figma/image/mnhaq3e1-aq8tf20.svg';
+            const uncheckedIcon = './.figma/image/mnhaq3e1-59l85ax.svg';
+
+            parent.querySelectorAll('.eb-option-item').forEach(item => {
+                item.classList.remove('selected');
+                item.querySelector('.check-icon').src = uncheckedIcon;
+            });
+            element.classList.add('selected');
+            element.querySelector('.check-icon').src = checkedIcon;
+        }
+
+        function selectOption(element) {
+            const parent = element.parentElement;
+            const checkedIcon = parent.getAttribute('data-checked');
+            const uncheckedIcon = parent.getAttribute('data-unchecked');
+
+            parent.querySelectorAll('.option-item').forEach(item => {
+                item.classList.remove('selected');
+                // 统一设为未选中图标
+                const img = item.querySelector('.check-icon');
+                if (img) img.src = uncheckedIcon;
+            });
+
+            element.classList.add('selected');
+            // 当前项设为选中图标
+            const selectedImg = element.querySelector('.check-icon');
+            if (selectedImg) selectedImg.src = checkedIcon;
+        }
+
+        // 处理文件上传回显
+        function handleFileUpload(inputElement) {
+            const file = inputElement.files[0];
+            if (file) {
+                // 找到对应的显示元素
+                const parentPanel = inputElement.closest('#eb-panel-upload');
+                if (parentPanel) {
+                    const textMain = parentPanel.querySelector('#uploadTextMain');
+                    const textSub = parentPanel.querySelector('#uploadTextSub');
+                    if (textMain && textSub) {
+                        textMain.textContent = file.name;
+                        textSub.textContent = "File uploaded successfully";
+                        textMain.style.color = "#1c2128"; // 改变颜色示意成功
+                        textSub.style.color = "#00c853";
+                    }
+                }
+            }
+        }
+
+        function goToStep(stepNumber) {
+            const aiCard = document.getElementById('aiCard');
+            if (!aiCard) return;
+
+            // 仅仅是隐藏/显示步骤，不应该影响外部的其他元素
+            aiCard.querySelectorAll('.step-content').forEach(content => {
+                content.style.display = 'none';
+                content.classList.remove('active');
+            });
+            
+            const targetStep = aiCard.querySelector('#step' + stepNumber);
+            if (targetStep) {
+                targetStep.style.display = 'flex';
+                targetStep.classList.add('active');
+            }
+        }
+
+        function populateResultCardData(node, billText) {
+            let systemSize = "13.2kW (≈ 30 panels)";
+            let batterySize = "30.00kWh Battery";
+            let netMin = 10000;
+            let netMax = 15000;
+            let rebate = 11500;
+            let extraCost = 2400;
+            let annualSavingsMin = 2800;
+            let annualSavingsMax = 3500;
+            let paybackMin = "3.0";
+            let paybackMax = "3.9";
+
+            if (billText.includes('Under $300')) {
+                systemSize = "5.0kW (≈ 12 panels)";
+                batterySize = "10.00kWh Battery";
+                netMin = 5000;
+                netMax = 7500;
+                rebate = 7500;
+                extraCost = 1200;
+                annualSavingsMin = 1200;
+                annualSavingsMax = 1800;
+                paybackMin = "4.0";
+                paybackMax = "5.2";
+            } else if (billText.includes('$300 - $500')) {
+                systemSize = "8.0kW (≈ 18 panels)";
+                batterySize = "15.00kWh Battery";
+                netMin = 7500;
+                netMax = 9500;
+                rebate = 10000;
+                extraCost = 1800;
+                annualSavingsMin = 1800;
+                annualSavingsMax = 2400;
+                paybackMin = "3.8";
+                paybackMax = "4.5";
+            } else if (billText.includes('$500 - $800') || billText.includes('Over $800')) {
+                systemSize = "10.0kW (≈ 24 panels)";
+                batterySize = "20.00kWh Battery";
+                netMin = 8500;
+                netMax = 12000;
+                rebate = 15000;
+                extraCost = 2200;
+                annualSavingsMin = 2200;
+                annualSavingsMax = 2900;
+                paybackMin = "3.5";
+                paybackMax = "4.2";
+            }
+
+            // Calculations
+            const afterMin = netMin + extraCost;
+            const afterMax = netMax + extraCost;
+            const afterRebate = rebate - extraCost;
+
+            // Formatter
+            const fmt = (num) => '$' + num.toLocaleString();
+
+            // DOM Updates
+            const systemTitle = node.querySelector('.a132KW30Panels3000KW');
+            if (systemTitle) systemTitle.textContent = `${systemSize} + ${batterySize}`;
+
+            const netInvestmentEl = node.querySelector('.a1000015000');
+            if (netInvestmentEl) netInvestmentEl.textContent = `${fmt(netMin)} – ${fmt(netMax)}`;
+
+            const rebateEl = node.querySelector('.incl1377Rebate');
+            if (rebateEl) rebateEl.textContent = `incl. ${fmt(rebate)} Rebate`;
+
+            const afterNetInvestmentEl = node.querySelector('.a1240017400');
+            if (afterNetInvestmentEl) afterNetInvestmentEl.textContent = `${fmt(afterMin)} - ${fmt(afterMax)}`;
+
+            const afterRebateEl = node.querySelector('.incl13377Rebate');
+            if (afterRebateEl) afterRebateEl.textContent = `incl. ${fmt(afterRebate)} Rebate`;
+
+            const extraCostEl = node.querySelector('.a2400');
+            if (extraCostEl) extraCostEl.textContent = `+${fmt(extraCost)}`;
+
+            const annualSavingsEl = node.querySelector('.a28003500Year');
+            if (annualSavingsEl) annualSavingsEl.textContent = `${fmt(annualSavingsMin)} – ${fmt(annualSavingsMax)} / year`;
+
+            const paybackEls1 = node.querySelectorAll('.a255');
+            paybackEls1.forEach(el => {
+                if (el.textContent.includes('years')) {
+                    el.textContent = `${paybackMin} - ${paybackMax} years`;
+                }
+            });
+            const paybackEls2 = node.querySelectorAll('.a205');
+            paybackEls2.forEach(el => {
+                if (el.textContent.includes('years')) {
+                    el.textContent = `${(parseFloat(paybackMin) + 1.5).toFixed(1)} - ${(parseFloat(paybackMax) + 1.5).toFixed(1)} years`;
+                }
+            });
+        }
+
+        function replaceAiCardWithResultCard() {
+            if (hasReplacedToResultCard) return;
+            const aiCard = document.getElementById('aiCard');
+            const tpl = document.getElementById('resultCardTemplate');
+            if (!aiCard || !tpl) return;
+
+            const node = tpl.content.firstElementChild.cloneNode(true);
+            hasReplacedToResultCard = true;
+            
+            // 填充默认数据（假设未指定特定电费，用 Default）
+            populateResultCardData(node, 'Default');
+
+            aiCard.replaceWith(node);
+            initCarousels(node);
+            initTabBars(node);
+        }
+
+        function initCarousels(root) {
+            const base = root || document;
+            base.querySelectorAll('.result-card .frame1000003175').forEach(el => {
+                if (el.dataset.carouselReady === '1') return;
+                el.dataset.carouselReady = '1';
+                setupAutoLoopCarousel(el);
+            });
+        }
+
+        function initTabBars(root) {
+            const base = root || document;
+            base.querySelectorAll('.result-card .instance').forEach(el => {
+                if (el.dataset.tabReady === '1') return;
+                el.dataset.tabReady = '1';
+
+                function activate(tabEl) {
+                    if (!tabEl || !el.contains(tabEl)) return;
+                    if (tabEl.closest('.singleTab')) return;
+
+                    const activeWrap = el.querySelector('.singleTab');
+                    if (activeWrap) {
+                        const activeTab = activeWrap.querySelector('.tab');
+                        if (activeTab) {
+                            activeWrap.replaceWith(activeTab);
+                        }
+                    }
+
+                    const wrap = document.createElement('div');
+                    wrap.className = 'singleTab';
+                    tabEl.replaceWith(wrap);
+                    wrap.appendChild(tabEl);
+                }
+
+                el.addEventListener('click', e => {
+                    const tabEl = e.target.closest('.tab');
+                    activate(tabEl);
+                });
+
+                el.addEventListener('keydown', e => {
+                    if (e.key !== 'Enter' && e.key !== ' ') return;
+                    const tabEl = e.target.closest('.tab');
+                    if (!tabEl) return;
+                    e.preventDefault();
+                    activate(tabEl);
+                });
+            });
+        }
+
+        function setupAutoLoopCarousel(el) {
+            const originals = Array.from(el.children);
+            if (originals.length <= 1) return;
+
+            const cloneFragment = document.createDocumentFragment();
+            originals.forEach(child => {
+                cloneFragment.appendChild(child.cloneNode(true));
+            });
+            el.appendChild(cloneFragment);
+
+            let originalWidth = el.scrollWidth / 2;
+
+            let rafId = 0;
+            let lastTs = 0;
+            let paused = false;
+            let isDown = false;
+            let startX = 0;
+            let startScrollLeft = 0;
+
+            function step(ts) {
+                if (!lastTs) lastTs = ts;
+                const dt = Math.min(64, ts - lastTs);
+                lastTs = ts;
+
+                if (!paused && !isDown) {
+                    el.scrollLeft += (40 * dt) / 1000;
+                    if (el.scrollLeft >= originalWidth - 1) {
+                        el.scrollLeft -= originalWidth;
+                    }
+                }
+
+                rafId = window.requestAnimationFrame(step);
+            }
+
+            function pause() {
+                paused = true;
+            }
+
+            function resume() {
+                paused = false;
+                lastTs = 0;
+            }
+
+            function onMouseDown(e) {
+                if (e.button !== 0) return;
+                isDown = true;
+                el.classList.add('is-dragging');
+                startX = e.pageX;
+                startScrollLeft = el.scrollLeft;
+                pause();
+                e.preventDefault();
+            }
+
+            function onMouseMove(e) {
+                if (!isDown) return;
+                const dx = e.pageX - startX;
+                el.scrollLeft = startScrollLeft - dx;
+            }
+
+            function stopDrag() {
+                if (!isDown) return;
+                isDown = false;
+                el.classList.remove('is-dragging');
+                resume();
+            }
+
+            function onTouchStart() {
+                pause();
+            }
+
+            function onTouchEnd() {
+                resume();
+            }
+
+            el.addEventListener('mouseenter', pause);
+            el.addEventListener('mouseleave', resume);
+            el.addEventListener('mousedown', onMouseDown);
+            window.addEventListener('mousemove', onMouseMove);
+            window.addEventListener('mouseup', stopDrag);
+            el.addEventListener('touchstart', onTouchStart, { passive: true });
+            el.addEventListener('touchend', onTouchEnd, { passive: true });
+            el.addEventListener('touchcancel', onTouchEnd, { passive: true });
+
+            el.dataset.carouselOriginalWidth = String(originalWidth);
+            el.scrollLeft = 0;
+            window.addEventListener('resize', () => {
+                originalWidth = el.scrollWidth / 2;
+                el.dataset.carouselOriginalWidth = String(originalWidth);
+            });
+            if (!rafId) rafId = window.requestAnimationFrame(step);
+        }
+
+        function startStageTransition() {
+            if (stageTransitionTimer) return;
+            const card = document.getElementById('aiCard');
+            if (card) {
+                card.classList.add('is-transitioning');
+            }
+
+            ensureProgressAtThird();
+            
+            // 为了展示修改后的文案，确保显示 step0 并且隐藏按钮
+            goToStep(0);
+            const step0 = document.getElementById('step0');
+            if(step0) {
+                const footer = step0.querySelector('.card-footer-buttons');
+                if (footer) footer.style.display = 'none';
+            }
+
+            stageTransitionTimer = window.setTimeout(() => {
+                if (card) {
+                    card.classList.remove('is-transitioning');
+                }
+                replaceAiCardWithResultCard();
+            }, 3000);
+        }
+
+        function chooseTailorPlan() {
+            // 修改上方卡片的文案表示收到，正在计算
+            const step0 = document.getElementById('step0');
+            if (step0) {
+                const titleEl = step0.querySelector('.tailor-title');
+                const descEl = step0.querySelector('.tailor-desc');
+                if (titleEl) titleEl.textContent = "Got it! Tailoring your plan...";
+                if (descEl) descEl.textContent = "We are adjusting your system size and battery based on your inputs.";
+            }
+            goToStep(1);
+        }
+
+        function chooseJustWait() {
+            // 修改上方卡片的文案表示知道了，直接使用默认方案
+            const step0 = document.getElementById('step0');
+            if (step0) {
+                const titleEl = step0.querySelector('.tailor-title');
+                const descEl = step0.querySelector('.tailor-desc');
+                if (titleEl) titleEl.textContent = "Okay, sticking with the smart estimate.";
+                if (descEl) descEl.textContent = "We will finalize the default system setup for you.";
+            }
+            finishFlow();
+        }
+
+        function finishFlow() {
+            // 修改上方卡片的文案表示计算完成，准备出结果
+            const step0 = document.getElementById('step0');
+            if (step0) {
+                const titleEl = step0.querySelector('.tailor-title');
+                const descEl = step0.querySelector('.tailor-desc');
+                if (titleEl) titleEl.textContent = "Almost there! ✨";
+                if (descEl) descEl.textContent = "Finalizing your optimal system configuration...";
+            }
+
+            startStageTransition();
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            startAnalysisProgress();
+            initCarousels(document);
+            initTabBars(document);
+            initChat();
+        });
+
+        // ==================== Local Chat & State Machine ====================
+        // 前端状态机，记录收集到的信息
+        let userState = {
+            hasCollectedElectricityBill: false,
+            hasCollectedUsagePattern: false
+        };
+
+        function appendUserMessage(text) {
+            const container = document.querySelector('.chat-content-inner');
+            const standalone = document.getElementById('standaloneCardsContainer');
+            const row = document.createElement('div');
+            row.className = 'chat-message-row user';
+            row.innerHTML = `<div class="bubble-user">${text}</div>`;
+            container.insertBefore(row, standalone);
+            scrollToBottom();
+        }
+
+        function appendAiMessage(text, callback) {
+            if (!text) return;
+            const container = document.querySelector('.chat-content-inner');
+            const standalone = document.getElementById('standaloneCardsContainer');
+            const row = document.createElement('div');
+            row.className = 'chat-message-row ai';
+            
+            // 创建气泡容器，但不立即放入 Markdown 解析后的完整 HTML
+            row.innerHTML = `<div class="bubble-ai markdown-body"></div>`;
+            container.insertBefore(row, standalone);
+            scrollToBottom();
+
+            const bubble = row.querySelector('.bubble-ai');
+            
+            // 模拟大模型 Token 流式输出
+            // 使用正则把文本拆分为：Markdown图片、Markdown链接、连续空白、连续非空白字符
+            const regex = /(!\[[^\]]*\]\([^)]*\))|(\[[^\]]*\]\([^)]*\))|(\n)|(\s+)|(\S+)/g;
+            const tokens = [];
+            let match;
+            while ((match = regex.exec(text)) !== null) {
+                tokens.push(match[0]);
+            }
+
+            let tokenIndex = 0;
+            let streamedText = ""; // 记录已经流式输出的原始 Markdown 文本
+            
+            function streamTokens() {
+                if (tokenIndex < tokens.length) {
+                    streamedText += tokens[tokenIndex];
+                    // 每次新增 token 后，实时用 marked 解析渲染
+                    bubble.innerHTML = marked.parse(streamedText);
+                    tokenIndex++;
+                    scrollToBottom();
+                    
+                    // 模拟网络延迟和推理变速，范围大致在 10ms 到 60ms 之间
+                    let delay = Math.random() * 50 + 10; 
+                    // 如果是图片或链接这种大块，稍微停顿一下
+                    if (tokens[tokenIndex - 1].startsWith('!') || tokens[tokenIndex - 1].startsWith('[')) {
+                        delay += 200;
+                    } else if (Math.random() < 0.1) {
+                        delay += 100; // 10%的概率出现卡顿
+                    }
+                    
+                    setTimeout(streamTokens, delay);
+                } else {
+                    // 流式输出结束后，执行回调
+                    scrollToBottom();
+                    if (callback) callback();
+                }
+            }
+            
+            streamTokens();
+        }
+
+        function scrollToBottom() {
+            const mainContent = document.querySelector('.main-content');
+            mainContent.scrollTop = mainContent.scrollHeight;
+        }
+
+        function handleAiCommand(command) {
+            // 我们不再使用底部固定容器，而是动态克隆卡片追加到聊天流中
+            const container = document.querySelector('.chat-content-inner');
+            const standalone = document.getElementById('standaloneCardsContainer');
+            
+            if (command === 'SHOW_BILL_CARD' || command === 'SHOW_USAGE_CARD') {
+                const templateId = command === 'SHOW_BILL_CARD' ? 'billCollectionCard' : 'usageCollectionCard';
+                const templateCard = document.getElementById(templateId);
+                if (!templateCard) return false;
+
+                const clonedCard = templateCard.cloneNode(true);
+                clonedCard.style.display = 'flex';
+                clonedCard.id = 'activeCollectionCard_' + Date.now();
+                
+                const row = document.createElement('div');
+                row.className = 'chat-message-row ai';
+                row.appendChild(clonedCard);
+                
+                // 将克隆的卡片包装在带有动画类的容器中追加到聊天流中
+                container.insertBefore(row, standalone);
+                setTimeout(scrollToBottom, 100);
+                return true;
+            }
+            return false;
+        }
+
+        function foldCardAndTriggerResult(cardElement, billText, usageText) {
+            // 优化收集卡片折叠效果：仅保留标题和被禁用的 Generate Plan 按钮（如图二）
+            cardElement.style.pointerEvents = 'none';
+            cardElement.style.opacity = '0.7';
+            
+            // 隐藏 tab bar 及其面板
+            const tabBar = cardElement.querySelector('.eb-tab-bar');
+            if(tabBar) tabBar.style.display = 'none';
+            const panels = cardElement.querySelectorAll('.eb-content-panel');
+            panels.forEach(p => p.style.display = 'none');
+
+            // 隐藏选项列表 (针对 usage card)
+            const optionsList = cardElement.querySelector('.options-list');
+            if(optionsList) optionsList.style.display = 'none';
+
+            // 修改卡片标题，表示收到，正在计算
+            const headerP = cardElement.querySelector('.eb-header p');
+            if (headerP) {
+                headerP.textContent = "Got it! Optimizing your tailored plan...";
+            }
+
+            // 触发新方案生成流程，并传递用户的选择参数
+            startStageTransitionNew(billText, usageText);
+        }
+
+        function foldAllPreviousPlanCards() {
+            // 1. 针对初始的 AI Loading 卡片（带 MP4 视频的巨大卡片）
+            const initialAiCard = document.getElementById('aiCard');
+            if (initialAiCard && !initialAiCard.classList.contains('folded')) {
+                initialAiCard.classList.add('folded');
+                
+                // 彻底隐藏 3D 动画视频区
+                const imgBox = initialAiCard.querySelector('.ai-card-image-box');
+                if (imgBox) imgBox.style.display = 'none';
+                
+                // 彻底隐藏下方所有的步骤内容和按钮
+                const stepContents = initialAiCard.querySelectorAll('.step-content');
+                stepContents.forEach(step => step.style.display = 'none');
+
+                // 显示一个简化的完成提示
+                const header = initialAiCard.querySelector('.ai-card-header');
+                if (header) {
+                    const span = header.querySelector('span');
+                    if(span) span.textContent = 'AI Initial Analysis (Completed)';
+                }
+                
+                // 让它变成一个扁平的小卡片
+                initialAiCard.style.paddingBottom = '16px';
+                initialAiCard.style.opacity = '0.6';
+                initialAiCard.style.pointerEvents = 'none';
+            }
+
+            // 2. 针对聊天流中已经生成过的历史 Result Card
+            const allResultCards = document.querySelectorAll('.chat-content-inner > .result-card');
+            allResultCards.forEach(card => {
+                if (!card.classList.contains('folded')) {
+                    card.classList.add('folded');
+                    // 图一效果：保留全貌，不折叠高度，仅降低透明度/加蒙层，禁止点击交互
+                    card.style.opacity = '0.5';
+                    card.style.pointerEvents = 'none';
+                    card.style.filter = 'grayscale(20%)';
+                }
+            });
+        }
+
+        // 修改按钮绑定的函数
+        function submitBillCard(btnElement) {
+            const currentCard = btnElement.closest('.eb-card');
+            
+            // 判断当前是哪种方式收集电费
+            const rangePanel = currentCard.querySelector('.eb-panel-range');
+            let billText = 'Unknown';
+            if (rangePanel && rangePanel.classList.contains('active')) {
+                // 获取选择的电费区间
+                const selectedBill = rangePanel.querySelector('.eb-option-item.selected .eb-option-text');
+                billText = selectedBill ? selectedBill.innerText : 'Unknown';
+            } else {
+                // 如果是上传账单，获取文件名
+                const uploadPanel = currentCard.querySelector('.eb-panel-upload');
+                const fileText = uploadPanel ? uploadPanel.querySelector('.uploadTextMain').innerText : '';
+                billText = fileText.includes('Click to upload') ? 'Uploaded Bill' : `Bill (${fileText})`;
+            }
+            
+            // 拼接假的用户消息显示在屏幕上
+            const fakeMessage = `I selected ${billText}.`;
+            appendUserMessage(fakeMessage);
+
+            // 折叠卡片并触发结果
+            foldCardAndTriggerResult(currentCard, billText, '');
+        }
+
+        function submitUsageCard(btnElement) {
+            const currentCard = btnElement.closest('.eb-card');
+            
+            // 获取选择的用电习惯
+            const selectedUsage = currentCard.querySelector('.option-item.selected .option-text-main');
+            const usageText = selectedUsage ? selectedUsage.innerText : 'Unknown';
+            
+            // 拼接假的用户消息显示在屏幕上
+            const fakeMessage = `My main usage is ${usageText}.`;
+            appendUserMessage(fakeMessage);
+
+            // 折叠卡片并触发结果
+            foldCardAndTriggerResult(currentCard, '', usageText);
+        }
+
+        let stageTransitionTimerNew = null;
+
+        function startStageTransitionNew(billText = '', usageText = '') {
+            if (stageTransitionTimerNew) clearTimeout(stageTransitionTimerNew);
+            
+            // 每次生成新方案前，先折叠历史方案卡片，保持屏幕清爽
+            foldAllPreviousPlanCards();
+
+            const container = document.querySelector('.chat-content-inner');
+            const standalone = document.getElementById('standaloneCardsContainer');
+
+            // 1. 动态生成一个简易的 Thinking 气泡/卡片
+            const thinkingRow = document.createElement('div');
+            thinkingRow.className = 'chat-message-row ai';
+            thinkingRow.innerHTML = `
+                <div class="bubble-ai" style="display:flex; align-items:center; gap:8px;">
+                    <img src="./.figma/image/mnhav6qj-88ly1h8.svg" class="progress-icon--spinner" style="width:20px;">
+                    <span>AI is re-analyzing and generating a new tailored plan...</span>
+                </div>`;
+            container.insertBefore(thinkingRow, standalone);
+            scrollToBottom();
+
+            // 2. 几秒钟后，替换成真正的 Result Card
+            stageTransitionTimerNew = window.setTimeout(() => {
+                thinkingRow.remove(); // 移除 thinking 气泡
+
+                const tpl = document.getElementById('resultCardTemplate');
+                if (tpl && tpl.content && tpl.content.firstElementChild) {
+                    const node = tpl.content.firstElementChild.cloneNode(true);
+                    
+                    // =============== 动态替换模版数据 ===============
+                    populateResultCardData(node, billText);
+                    // ===============================================
+
+                    const row = document.createElement('div');
+                    row.className = 'chat-message-row ai';
+                    row.appendChild(node);
+
+                    container.insertBefore(row, standalone);
+                    initCarousels(node);
+                    initTabBars(node);
+                    scrollToBottom();
+                } else {
+                    console.error("Result Card Template not found or invalid!");
+                }
+            }, 2500);
+        }
+
+        async function sendMessageToLLM(text) {
+            // Update UI
+            appendUserMessage(text);
+
+            // 添加 Thinking 状态
+            const thinkingId = 'thinking-' + Date.now() + '-' + Math.random().toString(36).substr(2, 9);
+            const container = document.querySelector('.chat-content-inner');
+            const standalone = document.getElementById('standaloneCardsContainer');
+            const thinkingRow = document.createElement('div');
+            thinkingRow.className = 'chat-message-row ai';
+            thinkingRow.id = thinkingId;
+            thinkingRow.innerHTML = `
+                <div class="bubble-ai" style="display:flex; align-items:center; gap:8px;">
+                    <img src="./.figma/image/mnhav6qj-88ly1h8.svg" class="progress-icon--spinner" style="width:20px;">
+                    <span>Emily is thinking...</span>
+                </div>`;
+            container.insertBefore(thinkingRow, standalone);
+            scrollToBottom();
+
+            // 模拟网络延迟和本地逻辑处理
+            setTimeout(() => {
+                const tRow = document.getElementById(thinkingId);
+                if (tRow) tRow.remove();
+
+                // 本地关键字召回逻辑
+                const lowerText = text.toLowerCase();
+                
+                if (lowerText.includes('my electricity bill is killing me') || lowerText.includes('ac all night') || lowerText.includes('killing me')) {
+                    appendAiMessage(
+                        "I hear you. 🌙High electricity bills can be really frustrating. Using AC all night or having most usage after sunset means a Solar + Battery System is absolutely essential for you, rather than just solar panels. Let me optimize your setup for maximum night-time storage and savings.\n\nI've optimized your system!🎯Battery capacity increased based on your night-time usage pattern.This setup will store solar energy during the day and power your AC at night, dramatically reducing your bills. See the updated numbers above! ✨",
+                        () => {
+                            // 直接触发新方案生成的过渡效果
+                            startStageTransitionNew('Unknown', 'Evening & Night');
+                        }
+                    );
+                } else if (lowerText.includes('how accurate is this price') || lowerText.includes('bill') || lowerText.includes('price')) {
+                    appendAiMessage(
+                        "Great question! 💡 The current quote is a smart estimate based on the average household in your neighborhood. To give you a more tailored plan, I just need to know a tiny bit more about your energy habits. Should we refine it?",
+                        () => { handleAiCommand('SHOW_BILL_CARD'); }
+                    );
+                } else if (lowerText.includes('can you design a solar battery system') || lowerText.includes('daily electricity usage') || lowerText.includes('daily electricity')) {
+                    appendAiMessage(
+                        "Sure thing! Let’s start by checking your energy usage habits to make sure the system is perfectly sized just for you.\n\nI’ve pulled up typical electricity consumption profile for reference, including the peak usage times and daily power needs.\n\nBased on your habits, would you prefer a system focused more on backup power, self-consumption, or maximizing your solar savings?🔋",
+                        () => { handleAiCommand('SHOW_USAGE_CARD'); }
+                    );
+                } else if (lowerText.includes('fox cq6') || lowerText.includes('battery system') || lowerText.includes('usage')) {
+                    appendAiMessage(
+                        "Excellent choice! 🌟 You have a great eye for both performance and aesthetics. The Fox CQ6 is a fantastic system that packs massive energy into a really sleek, space-saving stack. I've updated your design to feature the **[Fox CQ6 High Performer]** setup. Let's see how this powerhouse matches your roof!\n\nTo make sure the system is perfectly sized for you, do you run high-drain appliances (like an EV charger or pool pump) mainly at night?🔌",
+                        () => { handleAiCommand('SHOW_USAGE_CARD'); }
+                    );
+                } else if (lowerText.includes('longi') || lowerText.includes('recommend') || lowerText.includes('panel') || lowerText.includes('面板') || lowerText.includes('推荐')) {
+                    appendAiMessage(
+                        "LONGi makes some of the most reliable and efficient solar panels on the market! Based on your location, I'd highly recommend the **LONGi 475W Hi-MO X6 (Black Frame)**.\n\n![LONGi 475W Hi-MO X6](./demo演示素材/hardware%20image/square_3144a85a9f18352d852515c4e3150da1.jpg)\n\nIt looks incredibly sleek on the roof and offers a fantastic **23.3% efficiency**, meaning you get more power out of the same space without overcomplicating the setup.\n\nIf you'd like to see the specifics, you can check out the <a href='https://assets.solarbrain.com.au/uploads/attachment/file/2370/bf94a26aa50e03ba2026f2c7068a2f5c.pdf' target='_blank' rel='noopener noreferrer'>Official Datasheet here</a>.\n\nDoes this look like a good fit for your home? Let's check your energy usage so we can pair it with the perfect battery setup! 🔋",
+                        () => { handleAiCommand('SHOW_USAGE_CARD'); }
+                    );
+                } else if (lowerText.includes('hello') || lowerText.includes('hi') || lowerText.includes('halo')) {
+                    appendAiMessage("Hello! I am Emily. How can I help you with your solar plan today?");
+                } else {
+                    appendAiMessage("Got it! Thanks for sharing. Is there anything else you'd like me to consider for your solar plan?");
+                }
+            }, 1000);
+        }
+
+        function chooseTailorPlan() {
+            goToStep(1);
+        }
+
+        function chooseJustWait() {
+            finishFlow();
+        }
+
+        function initChat() {
+            const input = document.getElementById('chatInput');
+            const btn = document.getElementById('sendBtn');
+
+            function resetInputHeight() {
+                input.style.height = '40px'; // 恢复为初始高度
+            }
+
+            input.addEventListener('input', function() {
+                this.style.height = '40px'; // 先恢复为单行的高度以计算准确的 scrollHeight
+                const newHeight = Math.min(this.scrollHeight, 120);
+                this.style.height = newHeight + 'px';
+                if (this.scrollHeight > 120) {
+                    this.style.overflowY = 'auto';
+                } else {
+                    this.style.overflowY = 'hidden';
+                }
+            });
+
+            btn.addEventListener('click', () => {
+                const text = input.value.trim();
+                if (text) {
+                    input.value = '';
+                    resetInputHeight();
+                    sendMessageToLLM(text);
+                }
+            });
+
+            input.addEventListener('keydown', (e) => {
+                // 回车发送，Shift+Enter 换行
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    const text = input.value.trim();
+                    if (text) {
+                        input.value = '';
+                        resetInputHeight();
+                        sendMessageToLLM(text);
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>

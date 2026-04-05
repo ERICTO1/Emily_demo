@@ -1,0 +1,1113 @@
+* {
+  box-sizing: border-box;
+}
+
+.frame1000003154 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 24px 4px 24px 24px;
+  box-shadow: -4px -4px 16px 0px #00e9441f, 4px 4px 16px 0px #0066ff1f;
+  background: var(--Neutral-Color-White, #ffffff);
+  padding: 16px;
+  width: 680px;
+  height: 1438px;
+  overflow: hidden;
+  row-gap: 8px;
+
+  .home9Fill {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    overflow: hidden;
+  }
+
+  .analysisCompleted {
+    flex-shrink: 0;
+    line-height: 20px;
+    letter-spacing: 0;
+    color: var(--Neutral-Color-black, #1c2128);
+    font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 14px;
+  }
+
+  .frame1000002958 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    align-self: stretch;
+    column-gap: 8px;
+
+    .checkboxCircleFill {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      overflow: hidden;
+    }
+  }
+
+  .frame1000003174 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    align-self: stretch;
+    column-gap: 8px;
+
+    .tagProjectType {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      border-radius: 5px;
+      background: var(--Primary-Color-Brand-Blue, #1578d0);
+      padding: 2px;
+
+      .frame {
+        width: 19px;
+        height: 19px;
+        overflow: hidden;
+      }
+    }
+
+    .newSystem {
+      flex-shrink: 0;
+      line-height: 28px;
+      letter-spacing: 0;
+      color: var(--Neutral-Color-black, #1c2128);
+      font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+    }
+  }
+
+  .instance {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    align-self: stretch;
+    column-gap: 4px;
+    margin-right: 291px;
+    border-radius: 8px;
+    background: var(--Neutral-Color-BG, #f5f5f7);
+    padding: 4px;
+
+    .singleTab {
+      display: inline-flex;
+      flex-shrink: 0;
+      align-items: center;
+      column-gap: 4px;
+      border-radius: 4px;
+      box-shadow: var(
+        --Shadow-Small,
+        0px 0px 2px 0px #00396714,
+        0px 2px 4px 0px #00396714
+      );
+      background: var(--Neutral-Color-White, #ffffff);
+      padding: 4px 8px;
+    }
+
+    .tab {
+      flex-shrink: 0;
+      padding: 4px 8px;
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--Neutral-Color-Blue-Gray, #5f6975);
+      font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+  }
+
+  .frame1000003158 {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: flex-start;
+    align-self: stretch;
+    border-radius: 8px;
+    box-shadow: var(
+      --Shadow-Small,
+      0px 0px 2px 0px #00396714,
+      0px 2px 4px 0px #00396714
+    );
+    background: #ffffff;
+
+    .button2 {
+      flex-shrink: 0;
+      line-height: 16px;
+      letter-spacing: 0;
+      color: var(--Neutral-Color-White, #ffffff);
+      font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 12px;
+    }
+
+    .frame1000003162 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      justify-content: flex-end;
+      padding: 8px;
+      backdrop-filter: blur(12px);
+
+      .a132KW30Panels3000KW {
+        flex-grow: 1;
+        line-height: 16px;
+        letter-spacing: 0;
+        color: var(--Secondary-Color-Brand-Green, #3ec064);
+        font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .frame1000003156 {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: flex-start;
+        justify-content: flex-end;
+        column-gap: 8px;
+
+        .checkboxMultipleBlan {
+          flex-shrink: 0;
+          width: 12px;
+          height: 12px;
+          overflow: hidden;
+        }
+
+        .instance2 {
+          display: inline-flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          column-gap: 4px;
+          border: 1px solid var(--Neutral-Color-Line, #e2e6ec);
+          border-radius: 4px;
+          background: var(--Neutral-Color-White, #ffffff);
+          padding: 3px 7px;
+
+          .button {
+            flex-shrink: 0;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: var(--Primary-Color-Brand-Blue, #1578d0);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+          }
+        }
+
+        .instance3 {
+          display: inline-flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          column-gap: 4px;
+          border-radius: 4px;
+          background: var(--Primary-Color-Brand-Blue, #1578d0);
+          padding: 4px 8px;
+        }
+      }
+    }
+
+    .frame1000002970 {
+      position: relative;
+      flex-shrink: 0;
+      align-self: stretch;
+      border-radius: 8px;
+      background: #ffffff;
+      height: 486px;
+      overflow: hidden;
+
+      .image8 {
+        display: flex;
+        position: absolute;
+        top: -1px;
+        right: 0;
+        bottom: 1px;
+        left: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 8px;
+        width: 648px;
+        height: 486px;
+        background-image: url(../image/mnil9axm-gr0k4ah.png),
+          url(../image/mnil9axm-2ku5b9v.png);
+        background-position: center, center;
+        background-size: cover, cover;
+        background-repeat: no-repeat;
+
+        .frame1000003178 {
+          display: flex;
+          align-items: center;
+          align-self: stretch;
+          justify-content: space-between;
+          padding: 8px;
+          min-width: 648px;
+
+          .instance4 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 4px;
+            border-radius: 8px;
+            background: var(--Neutral-Color-BG, #f5f5f7);
+            padding: 4px;
+
+            .singleTab2 {
+              display: inline-flex;
+              flex-shrink: 0;
+              align-items: center;
+              column-gap: 4px;
+              border-radius: 4px;
+              box-shadow: var(
+                --Shadow-Small,
+                0px 0px 2px 0px #00396714,
+                0px 2px 4px 0px #00396714
+              );
+              background: var(--Neutral-Color-White, #ffffff);
+              padding: 4px 8px;
+            }
+
+            .singleTab3 {
+              display: inline-flex;
+              flex-shrink: 0;
+              align-items: center;
+              column-gap: 4px;
+              border-radius: 4px;
+              padding: 4px 8px;
+            }
+          }
+
+          .frame1000003176 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            column-gap: 8px;
+
+            .frame1000003160 {
+              display: flex;
+              flex-shrink: 0;
+              align-items: center;
+              justify-content: center;
+              column-gap: 10px;
+              border-radius: 999px;
+              background: #00000066;
+              padding: 8px;
+              overflow: hidden;
+              backdrop-filter: blur(6px);
+            }
+          }
+        }
+
+        .frame1000002968 {
+          display: inline-flex;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 4px;
+          margin: 414px 546px 0px 8px;
+        }
+      }
+
+      .instance5 {
+        display: flex;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        align-items: flex-start;
+        padding: 19px 11px 3px;
+        width: 80px;
+        height: 80px;
+        overflow: hidden;
+
+        .a2D {
+          position: relative;
+          border-radius: 799px;
+          background: #111111b2;
+          width: 58px;
+          height: 58px;
+          rotate: -45deg;
+
+          .e {
+            display: flex;
+            position: absolute;
+            top: 25px;
+            left: 46px;
+            align-items: center;
+            justify-content: center;
+            width: 8px;
+            height: 8px;
+            letter-spacing: 0;
+            color: var(--Neutral-Color-White, #ffffff);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+          }
+
+          .w {
+            display: flex;
+            position: absolute;
+            top: 25px;
+            left: 3px;
+            align-items: center;
+            justify-content: center;
+            width: 8px;
+            height: 8px;
+            letter-spacing: 0;
+            color: var(--Neutral-Color-White, #ffffff);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+          }
+
+          .n {
+            display: flex;
+            position: absolute;
+            top: 3px;
+            left: 25px;
+            align-items: center;
+            justify-content: center;
+            width: 8px;
+            height: 8px;
+            letter-spacing: 0;
+            color: #ff3c3c;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+          }
+
+          .s {
+            display: flex;
+            position: absolute;
+            top: 46px;
+            left: 25px;
+            align-items: center;
+            justify-content: center;
+            width: 8px;
+            height: 8px;
+            letter-spacing: 0;
+            color: var(--Neutral-Color-White, #ffffff);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+          }
+
+          .rectangle4516 {
+            position: absolute;
+            top: 25px;
+            left: 11px;
+            width: 18px;
+            height: 8px;
+          }
+
+          .rectangle4517 {
+            position: absolute;
+            top: 25px;
+            left: 29px;
+            width: 18px;
+            height: 8px;
+            rotate: -90deg;
+          }
+
+          .rectangle4519 {
+            position: absolute;
+            top: 34px;
+            left: 20px;
+            width: 18px;
+            height: 8px;
+            rotate: 180deg;
+          }
+
+          .rectangle4518 {
+            position: absolute;
+            top: 16px;
+            left: 20px;
+            width: 18px;
+            height: 8px;
+            rotate: 90deg;
+          }
+
+          .rectangle4525 {
+            position: absolute;
+            top: -6px;
+            left: 18px;
+            width: 18px;
+            height: 49px;
+            rotate: 45deg;
+          }
+
+          .rectangle4526 {
+            position: absolute;
+            top: 7px;
+            left: 31px;
+            width: 18px;
+            height: 49px;
+            rotate: 45deg;
+          }
+
+          .rectangle4524 {
+            position: absolute;
+            top: -6px;
+            left: 37px;
+            background: #ffffffcc;
+            width: 26px;
+            height: 26px;
+          }
+
+          .top {
+            position: absolute;
+            top: 1px;
+            left: 41px;
+            width: 19px;
+            height: 13px;
+            line-height: 13px;
+            letter-spacing: 0;
+            color: var(--Neutral-Color-black, #1c2128);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+          }
+        }
+      }
+    }
+  }
+
+  .frame1000003166 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    align-self: stretch;
+    column-gap: 4px;
+    padding-top: 4px;
+  }
+
+  .frame1000003168 {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: flex-start;
+    align-self: stretch;
+    border-radius: 8px;
+    box-shadow: var(
+      --Shadow-Small,
+      0px 0px 2px 0px #00396714,
+      0px 2px 4px 0px #00396714
+    );
+    background: #ffffff;
+    overflow: hidden;
+
+    .extraCost {
+      flex-shrink: 0;
+      line-height: 16px;
+      letter-spacing: 0;
+      color: var(--Neutral-Color-black, #1c2128);
+      font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 12px;
+    }
+
+    .frame1000003165 {
+      display: flex;
+      position: relative;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      box-shadow: 0 1px var(--Neutral-Color-Line, #e2e6ec);
+
+      .bookNow {
+        flex-shrink: 0;
+        line-height: 20px;
+        letter-spacing: 0;
+        color: var(--Neutral-Color-White, #ffffff);
+        font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        font-style: italic;
+      }
+
+      .frame1000003163 {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        align-items: flex-start;
+        border-width: 0px 1px 0px 0px;
+        border-style: solid;
+        border-color: var(--Neutral-Color-Line, #e2e6ec);
+        background-color: var(--Secondary-Color-Brand-Green, #3ec064);
+        background-image: linear-gradient(#fffffff5, #fffffff5);
+
+        .a255 {
+          flex-shrink: 0;
+          align-self: stretch;
+          line-height: 20px;
+          letter-spacing: 0;
+          color: var(--Secondary-Color-Brand-Green, #3ec064);
+          font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 14px;
+          font-weight: 700;
+        }
+
+        .netInvestment {
+          flex-shrink: 0;
+          align-self: stretch;
+          line-height: 16px;
+          letter-spacing: 0;
+          color: var(--Neutral-Color-black, #1c2128);
+          font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 12px;
+        }
+
+        .frame2 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 4px;
+          background-color: var(--Secondary-Color-Brand-Green, #3ec064);
+          padding: 8px;
+          background-image: linear-gradient(
+            90deg,
+            #ffffff00 0%,
+            #ffffff80 100%
+          );
+        }
+
+        .frame1000003088 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          padding: 8px;
+          row-gap: 2px;
+
+          .a1000015000 {
+            flex-shrink: 0;
+            align-self: stretch;
+            line-height: 24px;
+            letter-spacing: 0;
+            color: var(--Secondary-Color-Brand-Green, #3ec064);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+          }
+
+          .incl1377Rebate {
+            flex-shrink: 0;
+            align-self: stretch;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: var(--Secondary-Color-Brand-Green, #3ec064);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+          }
+        }
+
+        .frame3 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          padding: 0px 8px 8px;
+          row-gap: 2px;
+        }
+
+        .frame4 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          padding: 0px 8px 8px;
+          overflow: hidden;
+          row-gap: 2px;
+        }
+      }
+
+      .frame1000003164 {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        align-items: flex-start;
+        background-color: var(--Semantic-Color-Attention-or-Warning, #ea841e);
+        background-image: linear-gradient(#fffffff5, #fffffff5);
+
+        .a205 {
+          flex-shrink: 0;
+          align-self: stretch;
+          text-align: right;
+          line-height: 20px;
+          letter-spacing: 0;
+          color: var(--Semantic-Color-Attention-or-Warning, #ea841e);
+          font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 14px;
+          font-weight: 700;
+        }
+
+        .netInvestment2 {
+          flex-shrink: 0;
+          align-self: stretch;
+          text-align: right;
+          line-height: 16px;
+          letter-spacing: 0;
+          color: var(--Neutral-Color-black, #1c2128);
+          font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 12px;
+        }
+
+        .frame5 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          justify-content: flex-end;
+          column-gap: 4px;
+          background-color: var(--Semantic-Color-Attention-or-Warning, #ea841e);
+          padding: 8px;
+          background-image: linear-gradient(
+            90deg,
+            #ffffff80 0%,
+            #ffffff00 100%
+          );
+        }
+
+        .frame10000030882 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          padding: 8px;
+          row-gap: 2px;
+
+          .a1240017400 {
+            flex-shrink: 0;
+            align-self: stretch;
+            text-align: right;
+            line-height: 24px;
+            letter-spacing: 0;
+            color: var(--Semantic-Color-Attention-or-Warning, #ea841e);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+          }
+
+          .incl13377Rebate {
+            flex-shrink: 0;
+            align-self: stretch;
+            text-align: right;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: var(--Semantic-Color-Attention-or-Warning, #ea841e);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+          }
+        }
+
+        .frame6 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          padding: 0px 8px 8px;
+          row-gap: 2px;
+        }
+
+        .frame7 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          padding: 0px 8px 8px;
+          overflow: hidden;
+          row-gap: 2px;
+        }
+      }
+
+      .frame8 {
+        display: inline-flex;
+        position: absolute;
+        top: 16px;
+        left: 288px;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        box-shadow: var(
+          --Shadow-Small,
+          0px 0px 2px 0px #00396714,
+          0px 2px 4px 0px #00396714
+        );
+        background: #ffffff;
+        padding: 4px 8px;
+        width: 71px;
+        height: 42px;
+        overflow: hidden;
+        row-gap: 2px;
+
+        .a2400 {
+          flex-shrink: 0;
+          line-height: 16px;
+          letter-spacing: 0;
+          color: var(--Semantic-Color-Attention-or-Warning, #ea841e);
+          font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 12px;
+          font-weight: 700;
+        }
+      }
+    }
+
+    .frame1000003152 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      justify-content: center;
+      padding: 8px;
+      row-gap: 4px;
+
+      .a28003500Year {
+        flex-shrink: 0;
+        line-height: 20px;
+        letter-spacing: 0;
+        color: var(--Neutral-Color-black, #1c2128);
+        font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+      }
+    }
+
+    .aPricesReflectCurren {
+      flex-shrink: 0;
+      align-self: stretch;
+      padding: 8px;
+      width: 648px;
+      text-align: center;
+      line-height: 16px;
+      letter-spacing: 0;
+      color: var(--Neutral-Color-Light-Gray, #9ca3af);
+      font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 12px;
+    }
+  }
+
+  .frame1000003175 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: flex-start;
+    align-self: stretch;
+    column-gap: 8px;
+
+    .thumbUpFill {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      flex-shrink: 0;
+      width: 12px;
+      height: 12px;
+      overflow: hidden;
+    }
+
+    .goodWeEsa32KWhBatter {
+      flex-grow: 1;
+      align-self: stretch;
+      width: 184px;
+      line-height: 16px;
+      letter-spacing: 0;
+      color: var(--Neutral-Color-black, #1c2128);
+      font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 12px;
+    }
+
+    .img111 {
+      flex-shrink: 0;
+      align-self: stretch;
+      width: 200px;
+      height: 200px;
+    }
+
+    .frame1000003171 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      border-radius: 8px;
+      box-shadow: var(
+        --Shadow-Small,
+        0px 0px 2px 0px #00396714,
+        0px 2px 4px 0px #00396714
+      );
+      background: #ffffff;
+      overflow: hidden;
+
+      .frame1000003173 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        padding: 8px;
+        height: 92px;
+        row-gap: 4px;
+
+        .frame1000003172 {
+          display: flex;
+          position: relative;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 8px;
+          border-width: 0px 0px 0px 2px;
+          border-style: solid;
+          border-radius: 4px;
+          border-color: #ffffffd6;
+          background-color: #034073;
+          padding: 4px 8px 4px 6px;
+          background-image: linear-gradient(180deg, #ffffff 0%, #ffffffe5 100%);
+          backdrop-filter: blur(2px);
+
+          .establishedExpertise {
+            flex-grow: 1;
+            width: 168px;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: #034073;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-style: italic;
+          }
+        }
+      }
+    }
+
+    .frame1000003169 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      border-radius: 8px;
+      box-shadow: var(
+        --Shadow-Small,
+        0px 0px 2px 0px #00396714,
+        0px 2px 4px 0px #00396714
+      );
+      background: #ffffff;
+      overflow: hidden;
+
+      .frame10000031732 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: center;
+        padding: 8px;
+        height: 92px;
+        row-gap: 4px;
+
+        .frame10000031722 {
+          display: flex;
+          position: relative;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 8px;
+          border-width: 0px 0px 0px 2px;
+          border-style: solid;
+          border-radius: 4px;
+          border-color: #ffffffd6;
+          background-color: #e70013;
+          padding: 4px 8px 4px 6px;
+          background-image: linear-gradient(180deg, #ffffff 0%, #ffffffe5 100%);
+          backdrop-filter: blur(2px);
+
+          .establishedExpertise2 {
+            flex-grow: 1;
+            width: 168px;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: var(--Secondary-Color-Brand-Green, #3ec064);
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-style: italic;
+          }
+        }
+      }
+    }
+
+    .frame1000003170 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      border-radius: 8px;
+      box-shadow: var(
+        --Shadow-Small,
+        0px 0px 2px 0px #00396714,
+        0px 2px 4px 0px #00396714
+      );
+      background: #ffffff;
+      overflow: hidden;
+
+      .frame10000031733 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        padding: 8px;
+        height: 92px;
+        row-gap: 4px;
+
+        .frame10000031723 {
+          display: flex;
+          position: relative;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 8px;
+          border-width: 0px 0px 0px 2px;
+          border-style: solid;
+          border-radius: 4px;
+          border-color: #ffffffd6;
+          background-color: #15a7e0;
+          padding: 4px 8px 4px 6px;
+          background-image: linear-gradient(180deg, #ffffff 0%, #ffffffe5 100%);
+          backdrop-filter: blur(2px);
+
+          .establishedExpertise3 {
+            flex-grow: 1;
+            width: 168px;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: #15a7e0;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-style: italic;
+          }
+        }
+      }
+    }
+
+    .frame10000031725 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      border-radius: 8px;
+      box-shadow: var(
+        --Shadow-Small,
+        0px 0px 2px 0px #00396714,
+        0px 2px 4px 0px #00396714
+      );
+      background: #ffffff;
+      overflow: hidden;
+
+      .frame10000031734 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        padding: 8px;
+        height: 92px;
+        row-gap: 4px;
+
+        .frame10000031724 {
+          display: flex;
+          position: relative;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 8px;
+          border-width: 0px 0px 0px 2px;
+          border-style: solid;
+          border-radius: 4px;
+          border-color: #ffffffd6;
+          background-color: #ffc000;
+          padding: 4px 8px 4px 6px;
+          background-image: linear-gradient(180deg, #ffffff 0%, #ffffffe5 100%);
+          backdrop-filter: blur(2px);
+
+          .establishedExpertise4 {
+            flex-grow: 1;
+            width: 168px;
+            line-height: 16px;
+            letter-spacing: 0;
+            color: #ffc000;
+            font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-style: italic;
+          }
+        }
+      }
+    }
+  }
+
+  .aAiBasedAssessmentFi {
+    flex-shrink: 0;
+    align-self: stretch;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: var(--Neutral-Color-Light-Gray, #9ca3af);
+    font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+  }
+
+  .frame1000002993 {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: flex-start;
+    align-self: stretch;
+    row-gap: 8px;
+
+    .instance6 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      justify-content: center;
+      column-gap: 4px;
+      border-radius: 4px;
+      box-shadow: inset 0px 0px 3px 0px #ffffff;
+      padding: 6px 12px;
+      background-image: linear-gradient(90deg, #00ee46 3.94%, #428dff 95.29%);
+
+      .button3 {
+        flex-shrink: 0;
+        line-height: 20px;
+        letter-spacing: 0;
+        color: var(--Neutral-Color-White, #ffffff);
+        font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+    }
+
+    .instance7 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      justify-content: center;
+      column-gap: 4px;
+      border: 1px solid var(--Neutral-Color-Line, #e2e6ec);
+      border-radius: 4px;
+      background: var(--Neutral-Color-White, #ffffff);
+      padding: 5px 11px;
+
+      .button4 {
+        flex-shrink: 0;
+        line-height: 20px;
+        letter-spacing: 0;
+        color: var(--Primary-Color-Brand-Blue, #1578d0);
+        font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+    }
+  }
+}

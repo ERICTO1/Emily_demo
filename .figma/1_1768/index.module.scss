@@ -1,0 +1,37 @@
+* {
+  box-sizing: border-box;
+}
+
+.aChatBox {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  column-gap: 16px;
+  padding-right: 380px;
+  padding-left: 380px;
+  width: 1440px;
+  height: 56px;
+
+  .frame1000002892 {
+    display: inline-flex;
+    flex-grow: 1;
+    flex-shrink: 0;
+    align-items: flex-end;
+    column-gap: 16px;
+    margin-left: 456px;
+    border-radius: 24px 4px 24px 24px;
+    box-shadow: -4px -4px 16px 0px #00e9441f, 4px 4px 16px 0px #0066ff1f;
+    background: var(--Neutral-Color-White, #ffffff);
+    padding: 16px;
+    min-height: 56px;
+
+    .howAccurateIsThisPri {
+      flex-shrink: 0;
+      line-height: 24px;
+      letter-spacing: 0;
+      color: var(--Neutral-Color-black, #1c2128);
+      font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 16px;
+    }
+  }
+}
